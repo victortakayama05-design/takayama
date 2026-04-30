@@ -1,0 +1,65 @@
+{
+  "name": "Instagram Comment to DM - ViralAlchemy",
+  "nodes": [
+    {
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyMinute"
+            }
+          ]
+        },
+        "event": "newComment"
+      },
+      "id": "6d96de5b-6f4d-451e-92fb-1e3dfec8e0f5",
+      "name": "Instagram Trigger",
+      "type": "n8n-nodes-base.instagramTrigger",
+      "typeVersion": 1,
+      "position": [
+        250,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "sendDirectMessage",
+        "recipientId": "={{$json.from.id}}",
+        "message": "=Olá! Vi seu comentário no nosso post. Aqui está o link/arquivo prometido: [LINK_AQUI]"
+      },
+      "id": "2e85a67a-1c1f-4b0d-b8d4-f6d19a2b53e8",
+      "name": "Instagram",
+      "type": "n8n-nodes-base.instagram",
+      "typeVersion": 1,
+      "position": [
+        450,
+        300
+      ]
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Instagram Trigger": {
+      "main": [
+        [
+          {
+            "node": "Instagram",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "f7d3a0e4-5b2c-4710-9c8d-3f1a2b8e7c6d",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "viral-alchemy"
+  },
+  "id": "viral-alchemy-comment-dm",
+  "tags": []
+}
