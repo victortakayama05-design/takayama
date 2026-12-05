@@ -328,7 +328,7 @@ p,li,td,dd{hyphens:auto;hyphenate-limit-chars:11 5 5}
 .filter{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding:0;border:0}
 .filter label{cursor:pointer}
 .filter input{position:absolute;opacity:0;pointer-events:none}
-.filter span{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--line-2);border-radius:999px;font-size:.875rem;font-weight:500;color:var(--txt-2);transition:background-color .2s ease,color .2s ease,border-color .2s ease}
+.filter span{display:inline-block;padding:10px 14px;line-height:20px;border:1px solid var(--line-2);border-radius:999px;font-size:.875rem;font-weight:500;color:var(--txt-2);transition:background-color .2s ease,color .2s ease,border-color .2s ease}
 .filter input:checked+span{border-color:#fff;background:#fff;color:var(--ink-1)}
 .filter input:focus-visible+span{outline:2px solid var(--blue-hi);outline-offset:3px}
 .facts-table{width:100%;margin-top:20px;border-collapse:collapse}
@@ -453,6 +453,7 @@ p,li,td,dd{hyphens:auto;hyphenate-limit-chars:11 5 5}
 .faq{display:grid;gap:clamp(24px,5vw,64px)}
 .faq__list details{border-top:1px solid var(--pline)}
 .faq__list details:last-child{border-bottom:1px solid var(--pline)}
+.faq summary>span{min-width:0}
 .faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0;font-size:1.0625rem;font-weight:600;line-height:1.35;letter-spacing:-.01em;cursor:pointer;list-style:none}
 .faq__a{max-width:40rem;padding-bottom:22px;color:var(--ptxt-2)}
 .faq__a p+p{margin-top:12px}

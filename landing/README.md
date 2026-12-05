@@ -10,6 +10,8 @@ German single-page landing for EnduNAD+, written as plain HTML, CSS and a 1.3 kB
 | `src/img/original/` | Source product photos |
 | `src/wp/` | `functions.php`, `style.css` and `screenshot.png` of the theme |
 | `build.mjs` | Builds everything into `wordpress-theme/endunad-performance/` |
+| `tools/check.cjs` | Layout guard: overflow at 7 widths, console errors, failed requests |
+| `tools/upload.sh` | Uploads the built theme through Hostinger's file API (does not activate it) |
 | `wordpress-theme/endunad-performance/` | **The built theme, ready to upload** |
 
 ## Change something
@@ -19,6 +21,7 @@ cd landing
 npm install
 npm run build      # rebuilds wordpress-theme/endunad-performance/
 npm run serve      # http://127.0.0.1:8765/preview.html
+node tools/check.cjs   # with the server running: must print "ok" for every width
 ```
 
 - **Offer link**: `OFFER_URL` at the top of `build.mjs` (one place, used by every button).
