@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html {{HTML_ATTRS}}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{{HEAD_START}}
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="theme-color" content="#050A12">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="EnduNAD+ – Höchstleistung ohne Burnout">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:image" content="{{ASSETS}}/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{ASSETS}}/img/favicon.svg" type="image/svg+xml">
+{{PRELOAD}}
+<style>{{CSS}}</style>
+<script defer src="{{ASSETS}}/js/app.js?v={{VERSION}}"></script>
+{{HEAD_END}}
+</head>
+<body {{BODY_CLASS}}>
+{{BODY_OPEN}}
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3z"/><path d="M9 12l2.2 2.2L15 10.4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></symbol>
+  <symbol id="i-hex" viewBox="0 0 24 24"><path d="M12 2.5l8.2 4.75v9.5L12 21.5l-8.2-4.75v-9.5z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4.5 13.5H11l-1 8.5L19.5 10H13z"/></symbol>
+  <symbol id="i-focus" viewBox="0 0 24 24"><path d="M4 9V6a2 2 0 0 1 2-2h3M15 4h3a2 2 0 0 1 2 2v3M20 15v3a2 2 0 0 1-2 2h-3M9 20H6a2 2 0 0 1-2-2v-3"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-cycle" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.5-4.5L3 9M4 13a8 8 0 0 0 14.5 4.5L21 15M3 4v5h5M21 20v-5h-5"/></symbol>
+  <symbol id="i-level" viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 8-8M15 7h5v5"/></symbol>
+  <symbol id="i-glass" viewBox="0 0 24 24"><path d="M6 3h12M6 21h12M7 3c0 5 5 5 5 9s-5 4-5 9M17 3c0 5-5 5-5 9s5 4 5 9"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-9 5-14 15-14 0 10-5 15-14 15M5 19c3-5 6-8 10-10"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+</svg>
+
+<div class="progress" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Hauptnavigation">
+  <div class="wrap nav__in">
+    <a class="logo" href="#top" aria-label="EnduNAD+ – Startseite">Endu<b>NAD</b><i>+</i></a>
+    <div class="nav__links">
+      <a href="#ciencia">Wissenschaft</a>
+      <a href="#protocolo">Protokoll</a>
+      <a href="#formel">Formel</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a class="btn btn--cta btn--sm" href="#oferta" data-cta="nav">Jetzt starten</a>
+  </div>
+</nav>
+
+<main id="main">
+
+<!-- ───────────── HERO ───────────── -->
+<header class="hero" id="top">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="wrap hero__grid">
+    <p class="eyebrow hero__eyebrow"><span class="pulse"></span>Executive Performance Protokoll</p>
+    <h1 class="h1 hero__h1">Höchstleistung. <em>Ohne Burnout.</em></h1>
+    <p class="hero__sub">Mentale Klarheit und stabile Energie in Hochdruckphasen&nbsp;– mit dem 3‑Säulen-Protokoll aus Schlaf, Bewegung und gezielter NAD+‑Unterstützung.</p>
+
+    <ul class="claims hero__claims">
+      <li><svg class="ic"><use href="#i-check"/></svg><span>Niacin trägt zur <strong>Verringerung von Müdigkeit und Ermüdung</strong> bei<a class="fn" href="#fn-claims" aria-label="Fußnote">*</a></span></li>
+      <li><svg class="ic"><use href="#i-check"/></svg><span>Vitamin B6 trägt zu einem <strong>normalen Energiestoffwechsel</strong> bei<a class="fn" href="#fn-claims" aria-label="Fußnote">*</a></span></li>
+      <li><svg class="ic"><use href="#i-check"/></svg><span>Niacin trägt zur <strong>normalen psychischen Funktion</strong> bei<a class="fn" href="#fn-claims" aria-label="Fußnote">*</a></span></li>
+    </ul>
+
+    <div class="hero__cta">
+      <a class="btn btn--cta btn--lg" href="{{OFFER}}" target="_blank" rel="noopener nofollow sponsored" data-cta="hero" data-cta-primary>
+        <span>Jetzt Protokoll starten</span><svg class="ic btn__arrow"><use href="#i-arrow"/></svg>
+      </a>
+      <a class="btn btn--ghost" href="#formel">Die Formel ansehen</a>
+    </div>
+    <ul class="assure hero__assure">
+      <li><svg class="ic"><use href="#i-shield"/></svg>Originalprodukt mit Garantie</li>
+      <li><svg class="ic"><use href="#i-lock"/></svg>Sichere Zahlung</li>
+      <li><svg class="ic"><use href="#i-truck"/></svg>Verfolgbarer Versand</li>
+    </ul>
+
+    <div class="stage hero__stage" data-live>
+      <div class="stage__scene" data-scene>
+        <div class="stage__halo"></div>
+        <div class="stage__box"><x-img name="boxside" sizes="(min-width: 980px) 250px, 130px" alt="" eager></div>
+        <div class="stage__shadow"></div>
+        <div class="stage__bottle">
+          <x-img name="bottle" sizes="(min-width: 980px) 250px, 130px" alt="EnduNAD+ – Flasche mit 60 Kapseln, NAD+ Level Support" eager>
+          <span class="stage__sheen"></span>
+        </div>
+        <div class="orbit" aria-hidden="true">
+          <span class="orbit__ring"></span>
+          <i style="--i:0"><b><u></u></b></i>
+          <i style="--i:1"><b><u></u></b></i>
+          <i style="--i:2"><b><u></u></b></i>
+          <i style="--i:3"><b><u></u></b></i>
+          <i style="--i:4"><b><u></u></b></i>
+          <i style="--i:5"><b><u></u></b></i>
+        </div>
+        <div class="chip chip--a"><span>Niacin</span><strong>250&nbsp;mg</strong></div>
+        <div class="chip chip--b"><span>L‑Tryptophan</span><strong>200&nbsp;mg</strong></div>
+        <div class="chip chip--c"><span>EGCG</span><strong>60&nbsp;mg</strong></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <dl class="facts">
+      <div class="rv" style="--i:0"><dt>Niacin (Vitamin B3)</dt><dd>250<small>mg</small></dd><dd class="facts__sub">1562&nbsp;% NRV pro Tagesdosis</dd></div>
+      <div class="rv" style="--i:1"><dt>L‑Tryptophan</dt><dd>200<small>mg</small></dd><dd class="facts__sub">NAD+‑Vorstufe</dd></div>
+      <div class="rv" style="--i:2"><dt>EGCG aus Grüntee</dt><dd>60<small>mg</small></dd><dd class="facts__sub">pro Tagesdosis</dd></div>
+      <div class="rv" style="--i:3"><dt>Tagesportionen</dt><dd>30</dd><dd class="facts__sub">60 Kapseln · 2 täglich</dd></div>
+    </dl>
+  </div>
+</header>
+
+<!-- ───────────── PROBLEM ───────────── -->
+<section class="sec sec--ink" id="herausforderung">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Die Herausforderung</p>
+      <h2 class="h2 rv" style="--i:1">Die unsichtbaren Kosten des <em>10x‑Modus</em></h2>
+      <p class="lead rv" style="--i:2">Die Realität für alle, die Unternehmen mit exponentiellem Wachstum aufbauen.</p>
+    </div>
+
+    <div class="pain">
+      <figure class="daycard rv" data-draw>
+        <figcaption class="daycard__top">
+          <span class="mono">Energie · ein typischer Hochdruck-Tag</span>
+          <span class="daycard__legend"><i class="lg lg--a"></i>Heute<i class="lg lg--b"></i>Ziel des Protokolls</span>
+        </figcaption>
+        <div class="daychart">
+          <svg viewBox="0 0 560 280" role="img" aria-label="Schematischer Energieverlauf: Koffeinspitzen am Vormittag, Absturz nach 17 Uhr. Ziel des Protokolls: stabile Energie über den Tag.">
+            <defs>
+              <linearGradient id="g-day" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#FFB224"/><stop offset=".62" stop-color="#FFB224"/><stop offset=".8" stop-color="#FF6B4A"/><stop offset="1" stop-color="#FF4D6A"/></linearGradient>
+              <linearGradient id="g-fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FFB224" stop-opacity=".22"/><stop offset="1" stop-color="#FFB224" stop-opacity="0"/></linearGradient>
+            </defs>
+            <rect class="zone" x="24" y="206" width="512" height="54" rx="6"/>
+            <path class="grid" d="M24 60h512M24 133h512M24 206h512"/>
+            <path class="crash" d="M376 40v220"/>
+            <path class="area" d="M24 214C52 206 60 96 88 92s34 62 60 66 34-84 62-88 40 78 66 82 38-52 62-50 30 22 46 46 46 96 82 102 62 2 70 2V260H24z"/>
+            <path class="goal" d="M24 190C70 120 120 96 200 92s200-2 250 14 70 44 86 62"/>
+            <path class="line" pathLength="1" d="M24 214C52 206 60 96 88 92s34 62 60 66 34-84 62-88 40 78 66 82 38-52 62-50 30 22 46 46 46 96 82 102 62 2 70 2"/>
+            <g class="dots">
+              <g style="--d:0"><circle cx="88" cy="92" r="4.5"/></g>
+              <g style="--d:1"><circle cx="210" cy="70" r="4.5"/></g>
+              <g style="--d:2"><circle cx="338" cy="102" r="4.5"/></g>
+            </g>
+          </svg>
+          <b style="--x:15.7%;--y:29%;--d:0">Kaffee</b>
+          <b style="--x:37.5%;--y:21%;--d:1">Kaffee</b>
+          <b style="--x:60.4%;--y:32.5%;--d:2">Kaffee</b>
+          <b class="is-crash" style="--x:67.1%;--y:14%">17 Uhr</b>
+          <b class="is-zone" style="--x:6.4%;--y:90%">Überlebensmodus</b>
+        </div>
+        <div class="axis" aria-hidden="true"><span>06</span><span>10</span><span>14</span><span>18</span><span>22 Uhr</span></div>
+        <p class="daycard__note">Schematische Darstellung&nbsp;– keine Messdaten.</p>
+      </figure>
+
+      <ol class="pain__list">
+        <li class="rv" style="--i:0">
+          <span class="pain__n mono">01</span>
+          <div><h3 class="h3">12–14-Stunden-Tage</h3>
+          <p>Meetings, Vorstand, Finanzierungsrunden und Krisen verlängern den Tag weit über das Geplante hinaus. Die Uhr hört nicht auf&nbsp;– und Sie auch nicht.</p></div>
+        </li>
+        <li class="rv" style="--i:1">
+          <span class="pain__n mono">02</span>
+          <div><h3 class="h3">Fragmentierter Schlaf, sinkende Energie</h3>
+          <p>Zu viel Kaffee, Energie, die nach 17&nbsp;Uhr abstürzt. Koffein löst das Problem nicht mehr&nbsp;– es verschiebt nur den Zusammenbruch.</p></div>
+        </li>
+        <li class="rv" style="--i:2">
+          <span class="pain__n mono">03</span>
+          <div><h3 class="h3">Der Körper hält nicht Schritt</h3>
+          <p>Die echte Sorge, dass der Körper in den nächsten 5–10 Jahren dem Wachstum nicht mehr standhält, das das Unternehmen verlangt. Hat Leistung ein Verfallsdatum?</p></div>
+        </li>
+      </ol>
+    </div>
+
+    <blockquote class="truth rv">
+      <span class="mono">Die unbequeme Wahrheit</span>
+      <p>Man kann kein Unternehmen skalieren mit einem Körper im Überlebensmodus. Nachhaltige Höchstleistung erfordert <em>ein Protokoll</em>&nbsp;– nicht nur Willenskraft.</p>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ───────────── SCIENCE ───────────── -->
+<section class="sec sec--paper" id="ciencia">
+  <div class="wrap">
+    <div class="sci">
+      <div class="sci__copy">
+        <p class="eyebrow rv">Die Wissenschaft</p>
+        <h2 class="h2 rv" style="--i:1">Warum NAD+ zum Molekül der <em>Langlebigkeit</em> wurde</h2>
+        <p class="rv" style="--i:2"><strong>NAD+ (Nicotinamid-Adenin-Dinukleotid)</strong> ist ein Coenzym in jeder lebenden Zelle&nbsp;– zentral für die zelluläre Energieproduktion und an DNA-Reparaturprozessen beteiligt.<a class="ref" href="#q2">2</a></p>
+        <p class="rv" style="--i:3">Mit den Jahren sinkt der NAD+‑Gehalt: In menschlichen Hautproben war er umso niedriger, je älter die Spender waren.<a class="ref" href="#q1">1</a> Deshalb gehört NAD+ heute zu den meistuntersuchten Molekülen der Alternsforschung.</p>
+        <p class="rv" style="--i:4"><strong>EnduNAD+</strong> setzt genau dort an: mit Niacin und L‑Tryptophan&nbsp;– den Bausteinen, aus denen der Körper NAD+ bildet<a class="ref" href="#q3">3</a>&nbsp;– plus Vitamin&nbsp;B6 und ausgewählten Pflanzenextrakten.</p>
+      </div>
+
+      <div class="sci__viz rv" style="--i:2" data-live data-draw>
+        <div class="mol" aria-hidden="true">
+          <div class="mol__spin">
+            <svg class="mol__hex" viewBox="-110 -110 220 220"><polygon points="0,-90 78,-45 78,45 0,90 -78,45 -78,-45"/></svg>
+            <i style="--x:0px;--y:-90px"><b></b></i>
+            <i style="--x:78px;--y:-45px"><b></b></i>
+            <i style="--x:78px;--y:45px"><b></b></i>
+            <i style="--x:0px;--y:90px"><b></b></i>
+            <i style="--x:-78px;--y:45px"><b></b></i>
+            <i style="--x:-78px;--y:-45px"><b></b></i>
+          </div>
+          <span class="mol__label">NAD+</span>
+        </div>
+        <div class="decline">
+          <span class="mono">NAD+‑Gehalt</span>
+          <svg viewBox="0 0 420 140" role="img" aria-label="Schematische Darstellung: Der NAD+‑Gehalt nimmt mit dem Alter ab.">
+            <defs><linearGradient id="g-dec" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0AA2DA" stop-opacity=".3"/><stop offset="1" stop-color="#0AA2DA" stop-opacity="0"/></linearGradient></defs>
+            <path class="decline__grid" d="M20 30h380M20 80h380M20 130h380"/>
+            <path class="decline__area" d="M20 34C110 44 160 62 220 88s120 34 180 38V130H20z"/>
+            <path class="decline__line" pathLength="1" d="M20 34C110 44 160 62 220 88s120 34 180 38"/>
+          </svg>
+        </div>
+        <div class="axis" aria-hidden="true"><span>20</span><span>35</span><span>50</span><span>65</span><span>80 Jahre</span></div>
+        <p class="sci__cap">Schematisch nach Massudi et&nbsp;al., 2012.<a class="ref" href="#q1">1</a></p>
+      </div>
+    </div>
+
+    <div class="proven">
+      <div class="proven__head rv">
+        <span class="stamp"><svg class="ic"><use href="#i-shield"/></svg>EU‑zugelassene Angaben</span>
+        <h3 class="h3">Was gesichert ist&nbsp;– Wort für Wort</h3>
+        <p>Für Niacin und Vitamin&nbsp;B6 hat die EU nach wissenschaftlicher Prüfung diese gesundheitsbezogenen Angaben zugelassen.<a class="ref" href="#q4">4</a></p>
+      </div>
+      <ul class="proven__grid">
+        <li class="rv" style="--i:0"><svg class="ic"><use href="#i-bolt"/></svg><span class="mono">Energie</span><p>Niacin und Vitamin B6 tragen zu einem <strong>normalen Energiestoffwechsel</strong> bei.</p></li>
+        <li class="rv" style="--i:1"><svg class="ic"><use href="#i-cycle"/></svg><span class="mono">Müdigkeit</span><p>Niacin und Vitamin B6 tragen zur <strong>Verringerung von Müdigkeit und Ermüdung</strong> bei.</p></li>
+        <li class="rv" style="--i:2"><svg class="ic"><use href="#i-focus"/></svg><span class="mono">Psyche</span><p>Niacin und Vitamin B6 tragen zur <strong>normalen psychischen Funktion</strong> bei.</p></li>
+        <li class="rv" style="--i:3"><svg class="ic"><use href="#i-pulse"/></svg><span class="mono">Nervensystem</span><p>Niacin und Vitamin B6 tragen zu einer <strong>normalen Funktion des Nervensystems</strong> bei.</p></li>
+      </ul>
+      <p class="proven__fn" id="fn-claims">* Zugelassene gesundheitsbezogene Angaben gemäß Verordnung (EU) Nr.&nbsp;432/2012. EnduNAD+ liefert pro Tagesdosis (2&nbsp;Kapseln) 250&nbsp;mg Niacin (1562&nbsp;% NRV) und 2,8&nbsp;mg Vitamin&nbsp;B6 (200&nbsp;% NRV).</p>
+    </div>
+
+    <div class="cta-row rv">
+      <a class="btn btn--cta btn--lg" href="{{OFFER}}" target="_blank" rel="noopener nofollow sponsored" data-cta="science" data-cta-primary><span>Jetzt Protokoll starten</span><svg class="ic btn__arrow"><use href="#i-arrow"/></svg></a>
+      <p>Weiter zur offiziellen Bestellseite · Originalprodukt mit Garantie</p>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── PROTOCOL ───────────── -->
+<section class="sec sec--paper sec--flush" id="protocolo">
+  <div class="wrap">
+    <div class="head head--center">
+      <p class="eyebrow rv">Die Lösung</p>
+      <h2 class="h2 rv" style="--i:1">Das Protokoll in <em>3 Säulen</em></h2>
+      <p class="lead rv" style="--i:2">Ein vollständiges Framework für Führungskräfte, die Leistung ohne Kompromisse bei der Langlebigkeit wollen.</p>
+    </div>
+
+    <div class="pillars">
+      <article class="pillar" style="--n:0">
+        <header><span class="pillar__n">01</span><h3 class="h3">Schlaf &amp; Stressmanagement</h3><svg class="ic"><use href="#i-moon"/></svg></header>
+        <ul>
+          <li><strong>Abschaltroutine</strong> 60-Minuten-Protokoll vor dem Schlaf</li>
+          <li><strong>Schlafhygiene</strong> Temperatur, Licht, konsistentes Timing</li>
+          <li><strong>Terminlimits</strong> Nicht verhandelbare Erholungsblöcke</li>
+          <li><strong>Nervensystem-Regulierung</strong> Atmung, angewandte Achtsamkeit</li>
+        </ul>
+      </article>
+      <article class="pillar" style="--n:1">
+        <header><span class="pillar__n">02</span><h3 class="h3">Bewegung &amp; Energie</h3><svg class="ic"><use href="#i-pulse"/></svg></header>
+        <ul>
+          <li><strong>Minimal effektives Training</strong> 20–30&nbsp;Min. hohe Intensität, 3–4×/Woche</li>
+          <li><strong>Natürliches Licht</strong> 10–15&nbsp;Minuten Morgenprotokoll</li>
+          <li><strong>Strategische Ernährung</strong> Nährstoff-Timing für stabile Energie</li>
+          <li><strong>Intelligente Hydration</strong> Elektrolyte, nicht nur Wasser</li>
+        </ul>
+      </article>
+      <article class="pillar pillar--hl" style="--n:2">
+        <header><span class="pillar__n">03</span><h3 class="h3">Intelligente Supplementierung</h3><svg class="ic"><use href="#i-hex"/></svg></header>
+        <div class="pillar__split">
+          <ul>
+            <li><strong>Zelluläre Energie</strong> Niacin und L‑Tryptophan als NAD+‑Vorstufen</li>
+            <li><strong>Energiestoffwechsel</strong> Niacin und Vitamin&nbsp;B6<a class="fn" href="#fn-claims" aria-label="Fußnote">*</a></li>
+            <li><strong>Pflanzenstoffe</strong> EGCG, Apigenin, Resveratrol, Trigonellin</li>
+            <li><strong>Offen deklariert</strong> Jede Menge auf dem Etikett</li>
+          </ul>
+          <div class="pillar__prod">
+            <x-img name="bottle" sizes="120px" alt="EnduNAD+ Flasche">
+            <a class="tag tag--cta" href="#formel">Hier kommt EnduNAD+ ins Spiel<svg class="ic"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── FORMULA ───────────── -->
+<section class="sec sec--ink" id="formel">
+  <div class="wrap formula">
+    <div class="formula__copy">
+      <p class="eyebrow rv">Die Formel</p>
+      <h2 class="h2 rv" style="--i:1">Was in EnduNAD+ steckt&nbsp;– <em>offen deklariert</em></h2>
+      <p class="lead rv" style="--i:2">Keine verdeckten Mischungen. Jede Menge pro Tagesdosis (2&nbsp;Kapseln), jede Rolle im Konzept.</p>
+
+      <fieldset class="filter rv" style="--i:3">
+        <legend class="sr">Inhaltsstoffe filtern</legend>
+        <label><input type="radio" name="fx" id="fx-all" checked><span>Alle 9</span></label>
+        <label><input type="radio" name="fx" id="fx-pre"><span>NAD+‑Vorstufen</span></label>
+        <label><input type="radio" name="fx" id="fx-co"><span>Cofaktoren &amp; Pflanzenstoffe</span></label>
+        <label><input type="radio" name="fx" id="fx-poly"><span>Polyphenole &amp; ALA</span></label>
+      </fieldset>
+
+      <table class="facts-table rv" style="--i:4">
+        <caption class="sr">Inhaltsstoffe pro Tagesdosis (2 Kapseln) laut Etikett</caption>
+        <thead class="sr"><tr><th scope="col">Inhaltsstoff</th><th scope="col">Menge</th><th scope="col">Rolle im Konzept</th></tr></thead>
+        <tbody>
+          <tr data-g="pre"><th scope="row">Niacin <small>Vitamin B3</small></th><td class="amt">250&nbsp;mg<small>1562&nbsp;% NRV</small></td><td class="role">Direkte Vorstufe von NAD+.<a class="ref" href="#q3">3</a> Trägt zu einem normalen Energiestoffwechsel bei.<a class="fn" href="#fn-claims" aria-label="Fußnote">*</a></td></tr>
+          <tr data-g="pre"><th scope="row">L‑Tryptophan</th><td class="amt">200&nbsp;mg</td><td class="role">Essenzielle Aminosäure, aus der der Körper Niacin und damit NAD+ bilden kann.<a class="ref" href="#q3">3</a></td></tr>
+          <tr data-g="pre"><th scope="row">Bockshornklee-Extrakt <small>2&nbsp;% Trigonellin</small></th><td class="amt">300&nbsp;mg</td><td class="role">Trigonellin wurde 2024 in <i>Nature Metabolism</i> als NAD+‑Vorstufe beschrieben (Modellorganismen, menschliche Muskelzellen).<a class="ref" href="#q5">5</a></td></tr>
+          <tr data-g="co"><th scope="row">Vitamin B6</th><td class="amt">2,8&nbsp;mg<small>200&nbsp;% NRV</small></td><td class="role">Am Tryptophan-Stoffwechsel beteiligt. Trägt zur Verringerung von Müdigkeit und Ermüdung bei.<a class="fn" href="#fn-claims" aria-label="Fußnote">*</a></td></tr>
+          <tr data-g="co"><th scope="row">Kamillenblüten-Extrakt <small>5&nbsp;% Apigenin</small></th><td class="amt">150&nbsp;mg</td><td class="role">Apigenin wird in Zell- und Tierstudien als Hemmstoff des NAD+‑abbauenden Enzyms CD38 untersucht.<a class="ref" href="#q6">6</a></td></tr>
+          <tr data-g="co"><th scope="row">Schwarzer-Pfeffer-Extrakt <small>BioPerine®, 95&nbsp;% Piperin</small></th><td class="amt">2&nbsp;mg</td><td class="role">Standardisierter Piperin-Extrakt.</td></tr>
+          <tr data-g="poly"><th scope="row">Grüntee-Extrakt <small>40&nbsp;% EGCG</small></th><td class="amt">150&nbsp;mg<small>= 60&nbsp;mg EGCG</small></td><td class="role">EGCG ist das am besten untersuchte Catechin des grünen Tees.<a class="ref" href="#q7">7</a></td></tr>
+          <tr data-g="poly"><th scope="row">Weintrauben-Extrakt <small>2&nbsp;% Resveratrol</small></th><td class="amt">50&nbsp;mg</td><td class="role">Resveratrol ist ein Polyphenol der Weintraube.<a class="ref" href="#q8">8</a></td></tr>
+          <tr data-g="poly"><th scope="row">Alpha-Liponsäure <small>ALA</small></th><td class="amt">50&nbsp;mg</td><td class="role">Körpereigene Verbindung und Cofaktor mitochondrialer Enzyme.<a class="ref" href="#q9">9</a></td></tr>
+        </tbody>
+      </table>
+      <p class="formula__fn rv">Angaben laut Etikett. Gesundheitsbezogene Aussagen beziehen sich ausschließlich auf Niacin und Vitamin&nbsp;B6. Die übrigen Hinweise beschreiben den Stand der Forschung zu einzelnen Inhaltsstoffen&nbsp;– keine Wirkaussage zu EnduNAD+.</p>
+    </div>
+
+    <aside class="formula__viz rv" style="--i:2">
+      <div class="tilt" data-tilt>
+        <div class="tilt__in">
+          <span class="tilt__glow"></span>
+          <x-img name="boxside" sizes="(min-width: 980px) 360px, 220px" alt="EnduNAD+ Verpackung mit Nährwerttabelle">
+        </div>
+      </div>
+      <ul class="formula__stats">
+        <li><strong>9</strong><span>Inhaltsstoffe mit Mengenangabe</span></li>
+        <li><strong>2</strong><span>Kapseln täglich</span></li>
+        <li><strong>0</strong><span>verdeckte Mischungen</span></li>
+      </ul>
+      <p class="note"><strong>Wichtig:</strong> EnduNAD+ ersetzt keine gesunden Gewohnheiten oder ärztliche Betreuung. Es ist ein Unterstützungstool für alle, die sich bereits zu Leistung und Langlebigkeit verpflichtet haben.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ───────────── BENEFITS ───────────── -->
+<section class="sec sec--paper" id="beneficios">
+  <div class="wrap">
+    <div class="head head--center">
+      <p class="eyebrow rv">Ergebnisse</p>
+      <h2 class="h2 rv" style="--i:1">Was Sie erwarten können, wenn Sie das <em>Protokoll</em> integrieren</h2>
+      <p class="lead rv" style="--i:2">Vorteile, die auf die Realität von Führungskräften und Gründern zugeschnitten sind.</p>
+    </div>
+
+    <ul class="bento">
+      <li class="card rv" style="--i:0">
+        <span class="card__ic"><svg class="ic"><use href="#i-bolt"/></svg></span>
+        <h3 class="h3">Anhaltende Energie</h3>
+        <p>Mehr Energie über den Tag verteilt, weniger Nachmittagstief und geringere Abhängigkeit von Koffein, um das Tempo zu halten.</p>
+        <p class="card__proof"><svg class="ic"><use href="#i-check"/></svg>Niacin &amp; B6: normaler Energiestoffwechsel<a class="fn" href="#fn-claims" aria-label="Fußnote">*</a></p>
+      </li>
+      <li class="card rv" style="--i:1">
+        <span class="card__ic"><svg class="ic"><use href="#i-focus"/></svg></span>
+        <h3 class="h3">Mentale Klarheit</h3>
+        <p>Fokus und Klarheit für wichtige Entscheidungen, komplexe Verhandlungen und schwierige Gespräche, die die Zukunft des Unternehmens bestimmen.</p>
+        <p class="card__proof"><svg class="ic"><use href="#i-check"/></svg>Niacin &amp; B6: normale psychische Funktion<a class="fn" href="#fn-claims" aria-label="Fußnote">*</a></p>
+      </li>
+      <li class="card rv" style="--i:2">
+        <span class="card__ic"><svg class="ic"><use href="#i-cycle"/></svg></span>
+        <h3 class="h3">Optimierte Erholung</h3>
+        <p>Schlaf, Erholungsblöcke und Nährstoffe greifen ineinander&nbsp;– damit der Körper mit dem Stress intensiver Arbeitszyklen umgehen kann.</p>
+        <p class="card__proof"><svg class="ic"><use href="#i-check"/></svg>Niacin &amp; B6: weniger Müdigkeit und Ermüdung<a class="fn" href="#fn-claims" aria-label="Fußnote">*</a></p>
+      </li>
+      <li class="card rv" style="--i:3">
+        <span class="card__ic"><svg class="ic"><use href="#i-level"/></svg></span>
+        <h3 class="h3">Konstante Leistung</h3>
+        <p>Weniger Schwankungen in der Leistungsfähigkeit. Mehr Tage auf Höchstniveau, weniger Tage im Überlebensmodus.</p>
+        <p class="card__proof"><svg class="ic"><use href="#i-check"/></svg>Niacin &amp; B6: normale Funktion des Nervensystems<a class="fn" href="#fn-claims" aria-label="Fußnote">*</a></p>
+      </li>
+      <li class="card rv" style="--i:4">
+        <span class="card__ic"><svg class="ic"><use href="#i-glass"/></svg></span>
+        <h3 class="h3">Langfristige Perspektive</h3>
+        <p>Das Gefühl, in Langlebigkeit und Zellgesundheit zu investieren&nbsp;– nicht nur in Quartalsergebnisse. Das Spiel ist lang.</p>
+      </li>
+      <li class="card rv" style="--i:5">
+        <span class="card__ic"><svg class="ic"><use href="#i-leaf"/></svg></span>
+        <h3 class="h3">Polyphenol-Komplex</h3>
+        <p>EGCG aus Grüntee, Resveratrol-haltiger Traubenextrakt und Alpha-Liponsäure&nbsp;– ergänzt um Apigenin und Piperin. Milligramm für Milligramm deklariert.</p>
+      </li>
+    </ul>
+
+    <p class="note note--paper rv"><strong>Realistische Erwartungen:</strong> Ergebnisse variieren individuell. Viele Menschen berichten von spürbaren Unterschieden in Energie und Fokus innerhalb von 2–4 Wochen, wenn das Protokoll mit den anderen Säulen kombiniert wird. Andere brauchen mehr Zeit und Anpassungen in ihrer Routine. Es ist keine Magie, es ist Biologie.</p>
+
+    <div class="cta-row rv">
+      <a class="btn btn--cta btn--lg" href="{{OFFER}}" target="_blank" rel="noopener nofollow sponsored" data-cta="benefits" data-cta-primary><span>Jetzt Protokoll starten</span><svg class="ic btn__arrow"><use href="#i-arrow"/></svg></a>
+      <p>Weiter zur offiziellen Bestellseite · Sichere Zahlung</p>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── PROOF ───────────── -->
+<section class="sec sec--paper sec--flush" id="stimmen">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Validierung</p>
+      <h2 class="h2 rv" style="--i:1">Warum dies Teil der <em>High-Performance-Routine</em> sein sollte</h2>
+    </div>
+
+    <div class="voices">
+      <figure class="voice voice--lead rv">
+        <blockquote><p>„Als Fractional CTO für 3 Unternehmen gleichzeitig und Vater von zwei Kindern brauchte ich mehr als Kaffee und Disziplin. Das komplette Protokoll&nbsp;– Schlaf, Training und NAD+&nbsp;– hat meine Fähigkeit verändert, an allen Fronten präsent und scharf zu sein. Es geht nicht darum, mehr Stunden zu arbeiten, es geht um Klarheit in den Stunden, die zählen.“</p></blockquote>
+        <figcaption><span class="avatar" aria-hidden="true">TM</span><span><strong>Thomas&nbsp;M.</strong>Fractional CTO · 3 Startups gleichzeitig</span></figcaption>
+      </figure>
+      <figure class="voice rv" style="--i:1">
+        <blockquote><p>„Nach 8 Jahren, in denen ich das Unternehmen von 5 auf 150 Mitarbeiter skaliert habe, spürte ich, dass ich körperlich den Preis zahlte. Die Implementierung des Protokolls war nicht sofort wirksam, aber nach 6 Wochen war der Unterschied bei Energie und Schlafqualität real.“</p></blockquote>
+        <figcaption><span class="avatar" aria-hidden="true">KS</span><span><strong>Katharina&nbsp;S.</strong>CEO · B2B SaaS Scale-up</span></figcaption>
+      </figure>
+      <figure class="voice rv" style="--i:2">
+        <blockquote><p>„Was mich überzeugt hat, war der Ansatz: nicht ‚nimm das und alles ist gelöst‘, sondern ‚strukturiere dein Leben und nutze intelligente Supplementierung‘. EnduNAD+ ist seit 4 Monaten Teil meines Performance-Stacks.“</p></blockquote>
+        <figcaption><span class="avatar" aria-hidden="true">MT</span><span><strong>Markus&nbsp;T.</strong>Gründer · 2. Exit in Arbeit</span></figcaption>
+      </figure>
+    </div>
+    <p class="voices__fn">Erfahrungsberichte. Individuelle Ergebnisse können variieren.</p>
+
+    <div class="sources rv">
+      <div class="sources__head">
+        <span class="stamp"><svg class="ic"><use href="#i-check"/></svg>Basierend auf wissenschaftlicher Forschung</span>
+        <p>Es gibt Hunderte veröffentlichter Studien, die NAD+, seine Vorstufen und ihre Rolle für Zellfunktion, Energie und Alterungsprozesse untersuchen. Die Formel von EnduNAD+ orientiert sich an dieser Literatur.</p>
+      </div>
+      <details class="sources__list">
+        <summary>Quellen ansehen <svg class="ic"><use href="#i-chev"/></svg></summary>
+        <ol>
+          <li id="q1">Massudi H, Grant R, Braidy N, et al. Age-associated changes in oxidative stress and NAD+ metabolism in human tissue. <i>PLoS ONE.</i> 2012;7(7):e42357. <a href="https://doi.org/10.1371/journal.pone.0042357" target="_blank" rel="noopener nofollow">doi:10.1371/journal.pone.0042357</a></li>
+          <li id="q2">Covarrubias AJ, Perrone R, Grozio A, Verdin E. NAD+ metabolism and its roles in cellular processes during ageing. <i>Nat Rev Mol Cell Biol.</i> 2021;22(2):119–141. <a href="https://doi.org/10.1038/s41580-020-00313-x" target="_blank" rel="noopener nofollow">doi:10.1038/s41580-020-00313-x</a></li>
+          <li id="q3">Bogan KL, Brenner C. Nicotinic acid, nicotinamide, and nicotinamide riboside: a molecular evaluation of NAD+ precursor vitamins in human nutrition. <i>Annu Rev Nutr.</i> 2008;28:115–130. <a href="https://doi.org/10.1146/annurev.nutr.28.061807.155443" target="_blank" rel="noopener nofollow">doi:10.1146/annurev.nutr.28.061807.155443</a></li>
+          <li id="q4">Verordnung (EU) Nr.&nbsp;432/2012 der Kommission zur Festlegung einer Liste zulässiger gesundheitsbezogener Angaben über Lebensmittel (Einträge Niacin und Vitamin&nbsp;B6).</li>
+          <li id="q5">Membrez M, et al. Trigonelline is an NAD+ precursor that improves muscle function during ageing and is reduced in human sarcopenia. <i>Nat Metab.</i> 2024;6(3):433–447. <a href="https://doi.org/10.1038/s42255-024-00997-x" target="_blank" rel="noopener nofollow">doi:10.1038/s42255-024-00997-x</a></li>
+          <li id="q6">Escande C, Nin V, Price NL, et al. Flavonoid apigenin is an inhibitor of the NAD+ase CD38. <i>Diabetes.</i> 2013;62(4):1084–1093. <a href="https://doi.org/10.2337/db12-1139" target="_blank" rel="noopener nofollow">doi:10.2337/db12-1139</a></li>
+          <li id="q7">Cabrera C, Artacho R, Giménez R. Beneficial effects of green tea&nbsp;– a review. <i>J Am Coll Nutr.</i> 2006;25(2):79–99. <a href="https://doi.org/10.1080/07315724.2006.10719518" target="_blank" rel="noopener nofollow">doi:10.1080/07315724.2006.10719518</a></li>
+          <li id="q8">Baur JA, Sinclair DA. Therapeutic potential of resveratrol: the in vivo evidence. <i>Nat Rev Drug Discov.</i> 2006;5(6):493–506. <a href="https://doi.org/10.1038/nrd2060" target="_blank" rel="noopener nofollow">doi:10.1038/nrd2060</a></li>
+          <li id="q9">Shay KP, Moreau RF, Smith EJ, Smith AR, Hagen TM. Alpha-lipoic acid as a dietary supplement: molecular mechanisms and therapeutic potential. <i>Biochim Biophys Acta.</i> 2009;1790(10):1149–1160. <a href="https://doi.org/10.1016/j.bbagen.2009.07.026" target="_blank" rel="noopener nofollow">doi:10.1016/j.bbagen.2009.07.026</a></li>
+        </ol>
+        <p>Die Quellen beziehen sich auf einzelne Inhaltsstoffe und Grundlagenforschung, nicht auf Studien mit EnduNAD+ als Produkt.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── OFFER ───────────── -->
+<section class="sec sec--ink offer" id="oferta">
+  <div class="offer__bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="head head--center">
+      <p class="eyebrow rv">Starten</p>
+      <h2 class="h2 rv" style="--i:1">So testen Sie das Protokoll in den nächsten <em>4–12 Wochen</em></h2>
+      <p class="lead rv" style="--i:2">Das Minimum an Zeit, um echte Auswirkungen auf Ihre Routine zu bewerten.</p>
+    </div>
+
+    <div class="buy">
+      <div class="gallery rv">
+        <input class="sr" type="radio" name="g" id="g1" aria-label="Produktansicht 1" checked>
+        <input class="sr" type="radio" name="g" id="g2" aria-label="Produktansicht 2">
+        <input class="sr" type="radio" name="g" id="g3" aria-label="Produktansicht 3">
+        <input class="sr" type="radio" name="g" id="g4" aria-label="Produktansicht 4">
+        <div class="tilt gallery__main" data-tilt>
+          <div class="tilt__in">
+            <span class="tilt__glow"></span>
+            <div class="g g1"><x-img name="duoside" sizes="(min-width: 980px) 460px, 86vw" alt="EnduNAD+ Flasche und Verpackung"></div>
+            <div class="g g2"><x-img name="duo" sizes="(min-width: 980px) 460px, 86vw" alt="EnduNAD+ Flasche und Verpackung, Frontansicht"></div>
+            <div class="g g3"><x-img name="bottle" sizes="(min-width: 980px) 230px, 43vw" alt="EnduNAD+ Flasche"></div>
+            <div class="g g4"><x-img name="boxside" sizes="(min-width: 980px) 280px, 52vw" alt="EnduNAD+ Verpackung mit Nährwerttabelle"></div>
+          </div>
+        </div>
+        <div class="gallery__thumbs">
+          <label for="g1"><x-img name="duoside" sizes="72px" alt=""></label>
+          <label for="g2"><x-img name="duo" sizes="72px" alt=""></label>
+          <label for="g3"><x-img name="bottle" sizes="36px" alt=""></label>
+          <label for="g4"><x-img name="boxside" sizes="44px" alt=""></label>
+        </div>
+      </div>
+
+      <div class="buy__info">
+        <span class="tag tag--plain rv">NAD+ Level Support</span>
+        <p class="buy__name rv" style="--i:1">EnduNAD+</p>
+        <p class="buy__tagline rv" style="--i:1">Nahrungsergänzungsmittel · 60 Kapseln · 30 Tagesportionen</p>
+        <ul class="ticks rv" style="--i:2">
+          <li><svg class="ic"><use href="#i-check"/></svg>250&nbsp;mg Niacin und 200&nbsp;mg L‑Tryptophan pro Tagesdosis</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>60&nbsp;mg EGCG pro Tagesdosis</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>9 Inhaltsstoffe, vollständig deklariert</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>2 Kapseln täglich&nbsp;– eine Flasche reicht 30 Tage</li>
+        </ul>
+
+        <div class="packs">
+          <article class="pack rv" style="--i:3">
+            <p class="pack__label mono">Erster Test</p>
+            <h3 class="pack__title">3 Flaschen</h3>
+            <p class="pack__desc">90 Tagesportionen&nbsp;– das Zeitfenster, um erste Auswirkungen zu bewerten. Ideal zum Starten.</p>
+            <a class="btn btn--line" href="{{OFFER}}" target="_blank" rel="noopener nofollow sponsored" data-cta="pack-3"><span>Mit 3 Flaschen starten</span><svg class="ic btn__arrow"><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="pack pack--hl rv" style="--i:4">
+            <span class="pack__badge">Empfohlen</span>
+            <p class="pack__label mono">Komplettes Protokoll</p>
+            <h3 class="pack__title">6 Flaschen</h3>
+            <p class="pack__desc">180 Tagesportionen&nbsp;– ein kompletter Zyklus für Anpassungen und eine fundierte Ergebnisbewertung.</p>
+            <a class="btn btn--cta" href="{{OFFER}}" target="_blank" rel="noopener nofollow sponsored" data-cta="pack-6" data-cta-primary><span>Komplettes Protokoll starten</span><svg class="ic btn__arrow"><use href="#i-arrow"/></svg></a>
+          </article>
+        </div>
+        <p class="buy__fn">Preis und Verfügbarkeit sehen Sie auf der offiziellen Bestellseite.</p>
+
+        <ul class="assure assure--row">
+          <li><svg class="ic"><use href="#i-shield"/></svg>Originalprodukt mit Garantie</li>
+          <li><svg class="ic"><use href="#i-lock"/></svg>Sichere Zahlung</li>
+          <li><svg class="ic"><use href="#i-truck"/></svg>Schneller, verfolgbarer Versand</li>
+        </ul>
+      </div>
+    </div>
+
+    <ol class="steps">
+      <li class="rv" style="--i:0"><span class="steps__n">1</span><h3 class="h3">Sichern Sie die Supplementierung</h3><p>Der erste Schritt ist die Supplementierungskomponente des Protokolls. Wir empfehlen, mit mindestens 3 Flaschen für ein konsistentes Bewertungsfenster zu beginnen.</p></li>
+      <li class="rv" style="--i:1"><span class="steps__n">2</span><h3 class="h3">Implementieren Sie die anderen Säulen</h3><p>EnduNAD+ funktioniert am besten in Kombination mit den Säulen Schlaf/Stress und Bewegung/Energie. Es ersetzt keine strukturierte Routine.</p></li>
+      <li class="rv" style="--i:2"><span class="steps__n">3</span><h3 class="h3">Überwachen und anpassen</h3><p>Verfolgen Sie subjektive Metriken (Energie, Fokus, Schlafqualität) und objektive (Trainingsleistung, Produktivität). Passen Sie nach Bedarf an.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ───────────── FAQ ───────────── -->
+<section class="sec sec--paper" id="faq">
+  <div class="wrap faq">
+    <div class="faq__head">
+      <p class="eyebrow rv">Fragen</p>
+      <h2 class="h2 rv" style="--i:1">Häufig gestellte <em>Fragen</em></h2>
+      <p class="lead rv" style="--i:2">Klare Antworten, bevor Sie starten.</p>
+    </div>
+    <div class="faq__list">
+      <details name="faq" class="rv">
+        <summary>Ersetzt EnduNAD+ die ärztliche Betreuung?<svg class="ic"><use href="#i-chev"/></svg></summary>
+        <div class="faq__a"><p><strong>Nein.</strong> EnduNAD+ ist ein Nahrungsergänzungsmittel, kein Medikament. Es ersetzt keine Arztbesuche, Routineuntersuchungen oder verschriebene Behandlungen. Wenn Sie bestimmte Gesundheitszustände haben oder in Behandlung sind, konsultieren Sie Ihren Arzt, bevor Sie eine Supplementierung beginnen.</p></div>
+      </details>
+      <details name="faq" class="rv">
+        <summary>Wie nehme ich EnduNAD+ ein?<svg class="ic"><use href="#i-chev"/></svg></summary>
+        <div class="faq__a"><p>Laut Etikett entspricht eine Portion <strong>2 Kapseln täglich</strong>. Eine Flasche enthält 60 Kapseln, also 30 Tagesportionen. Wir empfehlen die Einnahme zu einer Mahlzeit. Die empfohlene tägliche Verzehrsmenge darf nicht überschritten werden.</p></div>
+      </details>
+      <details name="faq" class="rv">
+        <summary>Wie schnell werde ich Ergebnisse bemerken?<svg class="ic"><use href="#i-chev"/></svg></summary>
+        <div class="faq__a"><p><strong>Das variiert individuell.</strong> Viele Menschen berichten von spürbaren Verbesserungen bei Energie und Fokus innerhalb von 2–4 Wochen, wenn das Supplement mit den anderen Säulen des Protokolls (Schlaf, Bewegung, Ernährung) kombiniert wird.</p><p>Andere brauchen 6–8 Wochen oder länger, um signifikante Unterschiede zu bemerken. Es ist keine Sofortlösung&nbsp;– es ist Unterstützung für zelluläre Prozesse, die Zeit brauchen.</p></div>
+      </details>
+      <details name="faq" class="rv">
+        <summary>Kann ich EnduNAD+ nehmen, wenn ich bereits andere Supplemente verwende?<svg class="ic"><use href="#i-chev"/></svg></summary>
+        <div class="faq__a"><p>EnduNAD+ wurde entwickelt, um mit den meisten gängigen Supplementen kompatibel zu sein (Whey Protein, Kreatin, Vitamin&nbsp;D, Omega&nbsp;3 usw.). Wenn Sie jedoch bereits Supplemente mit hohen Dosen von B‑Vitaminen oder anderen NAD+‑Vorstufen nehmen, konsultieren Sie einen Gesundheitsfachmann, um eine Überdosierung zu vermeiden.</p></div>
+      </details>
+      <details name="faq" class="rv">
+        <summary>Was ist der Unterschied zwischen EnduNAD+ und anderen NAD+‑Supplementen?<svg class="ic"><use href="#i-chev"/></svg></summary>
+        <div class="faq__a"><p>EnduNAD+ kombiniert NAD+‑Vorstufen (Niacin, L‑Tryptophan, Trigonellin aus Bockshornklee) mit Vitamin&nbsp;B6, Polyphenolen aus Grüntee und Weintraube, Alpha-Liponsäure, Apigenin und Piperin&nbsp;– alles mit Mengenangabe auf dem Etikett.</p><p>Es geht nicht um einen einzelnen Wirkstoff, sondern um eine Formel als Baustein eines Protokolls für nachhaltige Leistung&nbsp;– nicht nur isolierte Langlebigkeit.</p></div>
+      </details>
+      <details name="faq" class="rv">
+        <summary>Muss ich das komplette Protokoll machen oder kann ich nur das Supplement nehmen?<svg class="ic"><use href="#i-chev"/></svg></summary>
+        <div class="faq__a"><p>Sie können nur das Supplement nehmen, aber die Ergebnisse werden deutlich besser sein, wenn Sie alle 3 Säulen integrieren (Schlaf/Stress, Bewegung/Energie, Supplementierung).</p><p>Denken Sie so: EnduNAD+ ist wie hochwertiger Kraftstoff. Er funktioniert besser in einem gut gewarteten Motor (ausreichend Schlaf, Bewegung, strategische Ernährung) als in einem vernachlässigten. Es gibt keine Abkürzungen für nachhaltige Höchstleistung.</p></div>
+      </details>
+      <details name="faq" class="rv">
+        <summary>Gibt es Nebenwirkungen?<svg class="ic"><use href="#i-chev"/></svg></summary>
+        <div class="faq__a"><p>EnduNAD+ ist mit Inhaltsstoffen formuliert, die bei empfohlener Dosierung als sicher gelten. Einige Menschen können zu Beginn leichte Magen-Darm-Beschwerden erleben, besonders bei Einnahme auf nüchternen Magen.</p><p>Wir empfehlen die Einnahme mit Nahrung. Wenn Sie empfindlich auf einen Inhaltsstoff reagieren oder Nebenwirkungen bemerken, beenden Sie die Einnahme und konsultieren Sie einen Arzt.</p></div>
+      </details>
+      <details name="faq" class="rv">
+        <summary>Wie lange sollte ich es verwenden? Für immer?<svg class="ic"><use href="#i-chev"/></svg></summary>
+        <div class="faq__a"><p>Eine „ewige“ Nutzung ist nicht notwendig. Viele Führungskräfte nutzen EnduNAD+ in Zyklen&nbsp;– besonders in Phasen hoher Anforderungen (Fundraising, Launches, Expansion)&nbsp;– und machen dann Pausen zur Neubewertung.</p><p>Wir empfehlen einen minimalen Zyklus von 3–6 Monaten, um die echte Wirkung zu bewerten. Danach entscheiden Sie, ob es sinnvoll ist, fortzufahren, strategische Pausen einzulegen oder den Ansatz anzupassen.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── FINAL CTA ───────────── -->
+<section class="final" data-live>
+  <div class="final__bg" aria-hidden="true"></div>
+  <div class="wrap final__in">
+    <h2 class="h2 final__h rv">Bereit, in den nächsten <em>10–20 Jahren</em> auf Höchstniveau zu arbeiten?</h2>
+    <p class="lead rv" style="--i:1">Der Unterschied zwischen Führungskräften, die nachhaltige Höchstleistung erbringen, und denen, die schnell ausbrennen, ist weder Talent noch Willenskraft. Es ist das Protokoll.</p>
+    <div class="rv" style="--i:2">
+      <a class="btn btn--cta btn--lg" href="{{OFFER}}" target="_blank" rel="noopener nofollow sponsored" data-cta="final" data-cta-primary><span>Mein High-Performance-Protokoll starten</span><svg class="ic btn__arrow"><use href="#i-arrow"/></svg></a>
+    </div>
+    <ul class="assure assure--row assure--center rv" style="--i:3">
+      <li><svg class="ic"><use href="#i-shield"/></svg>Originalprodukt mit Garantie</li>
+      <li><svg class="ic"><use href="#i-lock"/></svg>Sichere Zahlung</li>
+      <li><svg class="ic"><use href="#i-truck"/></svg>Schneller, verfolgbarer Versand</li>
+    </ul>
+    <div class="final__img rv" style="--i:2"><x-img name="duo" sizes="(min-width: 980px) 520px, 80vw" alt="EnduNAD+ Flasche und Verpackung"></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo" href="#top" aria-label="EnduNAD+ – nach oben">Endu<b>NAD</b><i>+</i></a>
+      <p class="foot__tag">NAD+ Level Support für Höchstleistung</p>
+    </div>
+    <div class="foot__legal">
+      <p><strong>Wichtiger Hinweis:</strong> EnduNAD+ ist ein Nahrungsergänzungsmittel. Es ist kein Medikament. Es ist nicht dazu bestimmt, Krankheiten zu diagnostizieren, zu behandeln, zu heilen oder zu verhindern. Konsultieren Sie einen Arzt oder Ernährungsberater, bevor Sie eine Supplementierung beginnen. Ergebnisse können individuell variieren.</p>
+      <p>Nahrungsergänzungsmittel sind kein Ersatz für eine ausgewogene und abwechslungsreiche Ernährung und eine gesunde Lebensweise. Die empfohlene tägliche Verzehrsmenge darf nicht überschritten werden. Außerhalb der Reichweite von kleinen Kindern aufbewahren.</p>
+      <p>* Zugelassene gesundheitsbezogene Angaben gemäß Verordnung (EU) Nr.&nbsp;432/2012 für Niacin und Vitamin&nbsp;B6.</p>
+      <p>Diese Seite enthält Werbelinks (Affiliate-Links). Bei einer Bestellung über diese Links erhalten wir eine Provision&nbsp;– für Sie entstehen keine Mehrkosten.</p>
+      <p class="foot__copy">© 2026 EnduNAD+. Alle Rechte vorbehalten.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="dock" data-dock aria-hidden="true">
+  <div class="dock__prod"><x-img name="bottle" sizes="28px" alt=""><span><strong>EnduNAD+</strong>60 Kapseln · 30 Portionen</span></div>
+  <a class="btn btn--cta btn--sm" href="{{OFFER}}" target="_blank" rel="noopener nofollow sponsored" data-cta="dock" tabindex="-1"><span>Jetzt starten</span><svg class="ic btn__arrow"><use href="#i-arrow"/></svg></a>
+</div>
+
+{{BODY_END}}
+</body>
+</html>

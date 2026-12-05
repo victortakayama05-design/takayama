@@ -1,0 +1,14 @@
+/*
+Theme Name: EnduNAD+ Performance
+Theme URI: https://performance-de.elitevitalityhub.com/
+Author: Elite Vitality Hub
+Description: Single-page landing theme for EnduNAD+ (German). Static markup, inlined CSS, self-hosted fonts, responsive AVIF/WebP product images. Built from landing/ in the project repository.
+Version: 2.0.0
+Requires at least: 6.0
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: endunad-performance
+*/
+
+/* All page styles are inlined by index.php for the fastest first paint. */
