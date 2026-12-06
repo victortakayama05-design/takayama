@@ -75,7 +75,7 @@ $endunad_assets = get_template_directory_uri() . '/assets';
 <p class="bf-sub">Das Muster hinter dem Nachmittagstief, der Mechanismus in der Zelle und ein Protokoll mit drei Säulen. Mit Quellen&nbsp;– ohne Versprechen, die niemand halten kann.</p>
 </div>
 <div class="bf-grid">
-<div class="player" data-player data-dur="274.64" data-audio="" data-product-at="158.58">
+<div class="player" data-player data-dur="274.64" data-audio="<?php echo esc_url( $endunad_assets ); ?>/audio/briefing.mp3?v=2.1.0" data-product-at="158.58">
 <div class="vs" data-stage>
 <div class="vs__in">
 <div class="sc" id="sc-clock">

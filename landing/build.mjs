@@ -122,8 +122,11 @@ async function buildBriefing() {
   let productAt = 0;
   chapters.forEach((ch, ci) => {
     const tm = timings[ch.id];
-    const dur = hasAudio ? probe(audioFiles[ci]) : tm.duration;
-    if (hasAudio && Math.abs(dur - tm.duration) > 0.4) console.warn(`! ${ch.id}: audio is ${dur.toFixed(2)}s, timings say ${tm.duration}s`);
+    // Offsets come from the timings, not from ffprobe: a file's reported length includes MP3
+    // padding (about 0.04 s per chapter) that is trimmed when the chapters are joined, and
+    // adding it up would let captions drift behind the voice. The probe is only a sanity check.
+    const dur = tm.duration;
+    if (hasAudio && Math.abs(probe(audioFiles[ci]) - dur) > 0.4) console.warn(`! ${ch.id}: audio is ${probe(audioFiles[ci]).toFixed(2)}s, timings say ${dur}s`);
     chaps.push({ title: ch.title, at: t, n: ci + 1 });
     if (ch.product) productAt = t;
     let wi = 0;
