@@ -49,17 +49,49 @@
     new IntersectionObserver(([e]) => nav.classList.toggle('is-stuck', !e.isIntersecting)).observe(top);
   }
 
-  // 4. Mobile dock: shown whenever no primary CTA (or the footer) is on screen.
+  // 4. Mobile dock: shown whenever no primary CTA (or the footer) is on screen. A page can hold it
+  //    back until the reader has passed a marker (<i data-dock-gate>), e.g. the middle of an article.
   const dock = d.querySelector('[data-dock]');
   if (dock) {
     const onScreen = new Set();
-    new Promise((ready) => {
-      const io = new IntersectionObserver((entries) => {
-        entries.forEach((e) => (e.isIntersecting ? onScreen.add(e.target) : onScreen.delete(e.target)));
-        dock.classList.toggle('is-on', onScreen.size === 0);
-        ready();
-      });
-      $$('[data-cta-primary], .foot').forEach((el) => io.observe(el));
+    const gate = d.querySelector('[data-dock-gate]');
+    let open = !gate;
+    const sync = () => dock.classList.toggle('is-on', open && onScreen.size === 0);
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => (e.isIntersecting ? onScreen.add(e.target) : onScreen.delete(e.target)));
+      sync();
+    });
+    $$('[data-cta-primary], .foot').forEach((el) => io.observe(el));
+    if (gate) {
+      new IntersectionObserver(([e]) => {
+        open = e.isIntersecting || e.boundingClientRect.top < 0;
+        sync();
+      }).observe(gate);
+    }
+  }
+
+  const track = (event, data) => {
+    (window.dataLayer = window.dataLayer || []).push(Object.assign({ event }, data));
+    if (typeof window.gtag === 'function') window.gtag('event', event, data);
+  };
+
+  // 4b. Reading depth for long-form pages (<article data-read>): one event per quarter.
+  const article = d.querySelector('[data-read]');
+  if (article) {
+    article.style.position = 'relative';
+    const depth = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (!e.isIntersecting) continue;
+        depth.unobserve(e.target);
+        track('read_depth', { percent: Number(e.target.dataset.p) });
+      }
+    });
+    [25, 50, 75, 100].forEach((p) => {
+      const mark = d.createElement('i');
+      mark.dataset.p = p;
+      mark.style.cssText = `position:absolute;left:0;top:calc(${p}% - 2px);width:1px;height:1px;pointer-events:none`;
+      article.append(mark);
+      depth.observe(mark);
     });
   }
 
@@ -129,8 +161,7 @@
     }
     const pos = a.dataset.cta;
     if (!pos) return;
-    (window.dataLayer = window.dataLayer || []).push({ event: 'cta_click', cta_position: pos, cta_url: a.href });
-    if (typeof window.gtag === 'function') window.gtag('event', 'cta_click', { cta_position: pos });
+    track('cta_click', { cta_position: pos, cta_url: a.href });
     if (typeof window.fbq === 'function') window.fbq('trackCustom', 'CTAClick', { position: pos });
   });
 })();

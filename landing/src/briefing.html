@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html {{HTML_ATTRS}}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{{HEAD_START}}
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="theme-color" content="#04080F">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Executive Briefing: Warum um 17 Uhr die Energie fehlt">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:image" content="{{ASSETS}}/img/og.jpg">
+<link rel="icon" href="{{ASSETS}}/img/favicon.svg" type="image/svg+xml">
+{{PRELOAD}}
+<style>{{CSS}}</style>
+<script defer src="{{ASSETS}}/js/app.js?v={{VERSION}}"></script>
+<script defer src="{{ASSETS}}/js/briefing.js?v={{VERSION}}"></script>
+{{HEAD_END}}
+</head>
+<body {{BODY_CLASS}}>
+{{BODY_OPEN}}
+<a class="skip" href="#main">Zum Inhalt springen</a>
+{{> sprite}}
+{{> sprite-player}}
+
+<header class="bf-top">
+  <div class="wrap bf-top__in">
+    <a class="logo" href="{{HOME}}" aria-label="EnduNAD+ – Startseite">Endu<b>NAD</b><i>+</i></a>
+    <span class="mono">Executive Briefing · {{VSL_MMSS}}&nbsp;Min.</span>
+  </div>
+</header>
+
+<main id="main">
+<section class="bf-hero">
+  <div class="wrap">
+    <div class="bf-head">
+      <h1 class="bf-h1">Warum Ihre Energie um 17&nbsp;Uhr kippt&nbsp;– <em>und was dahintersteckt</em></h1>
+      <p class="bf-sub">Das Muster hinter dem Nachmittagstief, der Mechanismus in der Zelle und ein Protokoll mit drei Säulen. Mit Quellen&nbsp;– ohne Versprechen, die niemand halten kann.</p>
+    </div>
+
+    <div class="bf-grid">
+      <!-- The presentation: scenes are plain HTML/SVG, switched by briefing.js on the narration's timings. -->
+      <div class="player" data-player data-dur="{{VSL_DURATION}}" data-audio="{{VSL_AUDIO}}" data-product-at="{{VSL_PRODUCT_AT}}">
+        <div class="vs" data-stage>
+          <div class="vs__in">
+
+            <!-- 1 · 17 Uhr -->
+            <div class="sc" id="sc-clock">
+              <div class="clock" data-s="0">
+                <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><path class="clock__ticks" d="M50 8v7M92 50h-7M50 92v-7M8 50h7"/><path class="clock__hand" d="M50 50l13.5 23.4M50 50V19"/></svg>
+                <span class="clock__t">17:00</span>
+              </div>
+              <p class="k k--sm" data-s="1">Die wichtigste Entscheidung des Tages steht noch aus.</p>
+              <div class="meter" data-s="2"><span class="lbl">Energie</span><i><b></b></i><span class="lbl meter__v">aufgebraucht</span></div>
+            </div>
+
+            <div class="sc" id="sc-will">
+              <p class="k" data-s="0">Das ist kein <s>Willensproblem</s>.</p>
+              <p class="k k--sm dim" data-s="1">Und es liegt selten an zu wenig <s>Disziplin</s>.</p>
+            </div>
+
+            <div class="sc" id="sc-agenda">
+              <p class="k k--sm" data-s="0">In den nächsten fünf Minuten:</p>
+              <ol class="chips" data-s="0">
+                <li style="--d:1"><b>1</b><span>Das Muster</span></li>
+                <li style="--d:2"><b>2</b><span>Der Mechanismus</span></li>
+                <li style="--d:3"><b>3</b><span>Das Protokoll</span></li>
+              </ol>
+              <p class="k k--xs dim" data-s="1">Mit Quellen&nbsp;– und ohne Versprechen, die niemand halten kann.</p>
+            </div>
+
+            <!-- 2 · Das Muster -->
+            <div class="sc" id="sc-day">
+              <p class="lbl" data-s="0">Energie · ein typischer Hochdrucktag</p>
+              <div class="chart" data-s="0">
+                <svg class="chart__bg" viewBox="0 0 100 50" preserveAspectRatio="none" aria-hidden="true"><rect y="38" width="100" height="12"/><path d="M0 12.5h100M0 25h100M0 37.5h100"/></svg>
+                <div class="chart__rev">
+                  <svg viewBox="0 0 100 50" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="vg-day" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#FFB224"/><stop offset=".6" stop-color="#FFB224"/><stop offset=".74" stop-color="#FF6B4A"/><stop offset="1" stop-color="#FF4D6A"/></linearGradient>
+                      <linearGradient id="vg-day-f" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FFB224" stop-opacity=".2"/><stop offset="1" stop-color="#FFB224" stop-opacity="0"/></linearGradient>
+                    </defs>
+                    <path class="chart__area" d="M0 34C4 34 7 10 11 10S17 24 21 24 26 8 30 8 37 25 40 25 44.5 17 48 17 56 21 60 24 68 41 72 41 77 35 80 35 88 44 92 44 98 45 100 45V50H0z"/>
+                    <path class="chart__line" d="M0 34C4 34 7 10 11 10S17 24 21 24 26 8 30 8 37 25 40 25 44.5 17 48 17 56 21 60 24 68 41 72 41 77 35 80 35 88 44 92 44 98 45 100 45"/>
+                  </svg>
+                </div>
+                <i class="chart__mark" data-s="4" style="--x:68.75%"></i>
+                <b data-s="1" style="--x:9%;--y:20%">Kaffee 1</b>
+                <b data-s="2" style="--x:30%;--y:16%">Kaffee 2</b>
+                <b data-s="3" style="--x:48%;--y:34%">Kaffee 3</b>
+                <b class="is-crash" data-s="4" style="--x:68.75%;--y:0%">17 Uhr</b>
+                <b class="is-late" data-s="5" style="--x:80%;--y:70%">Kaffee 4</b>
+              </div>
+              <div class="chart__axis" data-s="0" aria-hidden="true"><span>06</span><span>10</span><span>14</span><span>18</span><span>22 Uhr</span></div>
+              <p class="lbl lbl--note" data-s="5">Verschoben&nbsp;– nicht behoben · schematische Darstellung</p>
+            </div>
+
+            <div class="sc" id="sc-caffeine">
+              <div class="swap">
+                <p class="k" data-s="0" data-u="1">Koffein <em>überdeckt</em> Müdigkeit. <span class="dim">Energie liefert es nicht.</span></p>
+                <p class="k k--xl" data-s="1">Wo entsteht <em>Energie</em> eigentlich?</p>
+              </div>
+            </div>
+
+            <!-- 3 · Der Mechanismus -->
+            <div class="sc sc--split" id="sc-cell">
+              <div class="cell" data-s="0">
+                <svg viewBox="0 0 120 120" aria-hidden="true">
+                  <circle class="cell__m" cx="60" cy="60" r="56"/>
+                  <circle class="cell__n" cx="42" cy="42" r="13"/>
+                  <g class="mito" transform="rotate(-22 78 76)"><rect x="55" y="63" width="46" height="26" rx="13"/><path d="M61 76q3.2-9 6.4 0t6.4 0 6.4 0 6.4 0 6.4 0"/></g>
+                  <g class="mito" transform="rotate(34 34 88)"><rect x="18" y="79" width="34" height="18" rx="9"/><path d="M23 88q2.3-6 4.6 0t4.6 0 4.6 0 4.6 0 4.6 0"/></g>
+                </svg>
+                <span class="hexb" data-s="1"><span>NAD+</span></span>
+              </div>
+              <div class="sc__txt">
+                <p class="k k--sm" data-s="0">Energie entsteht in den <em>Mitochondrien</em>.</p>
+                <p class="lbl" data-s="1">Dafür braucht jede Zelle das Coenzym NAD+</p>
+                <p class="flow" data-s="2"><span>Nährstoffe</span><i></i><span class="flow__hl">NAD+</span><i></i><span>Energie</span></p>
+              </div>
+            </div>
+
+            <div class="sc" id="sc-study">
+              <p class="lbl" data-s="0">Studie · PLoS ONE, 2012 · Quelle&nbsp;[1]</p>
+              <p class="k k--sm" data-s="0">NAD+ in menschlichen <em>Hautproben</em></p>
+              <div class="chart chart--dec" data-s="1">
+                <svg class="chart__bg" viewBox="0 0 100 50" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12.5h100M0 25h100M0 37.5h100"/></svg>
+                <div class="chart__rev">
+                  <svg viewBox="0 0 100 50" preserveAspectRatio="none" aria-hidden="true">
+                    <defs><linearGradient id="vg-dec" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3CC3F4" stop-opacity=".3"/><stop offset="1" stop-color="#3CC3F4" stop-opacity="0"/></linearGradient></defs>
+                    <path class="chart__area" d="M0 8C22 10 40 20 58 30S88 41 100 43V50H0z"/>
+                    <path class="chart__line" d="M0 8C22 10 40 20 58 30S88 41 100 43"/>
+                  </svg>
+                </div>
+                <b class="is-y">NAD+‑Gehalt</b>
+              </div>
+              <div class="chart__axis chart__axis--2" data-s="1" aria-hidden="true"><span>Neugeborene</span><span>77 Jahre</span></div>
+              <p class="lbl lbl--note" data-s="2">Je älter die Spender, desto niedriger · schematisch nach&nbsp;[1]</p>
+            </div>
+
+            <div class="sc" id="sc-precursors">
+              <p class="k k--sm" data-s="0">Woraus bildet der Körper NAD+?</p>
+              <p class="lbl" data-s="1">Zwei Bausteine aus der Nahrung · Quelle&nbsp;[3]</p>
+              <div class="pre">
+                <div class="pre__in">
+                  <div class="pre__c" data-s="2"><b>Niacin</b><span>Vitamin B3</span></div>
+                  <div class="pre__c" data-s="2" style="--d:1"><b>L‑Tryptophan</b><span>Aminosäure</span></div>
+                </div>
+                <svg class="ic pre__arrow" data-s="2" style="--d:2"><use href="#i-arrow"/></svg>
+                <span class="hexb hexb--lg" data-s="1"><span>NAD+</span></span>
+              </div>
+            </div>
+
+            <!-- 4 · Was offiziell gilt -->
+            <div class="sc" id="sc-regulation">
+              <div class="swap">
+                <div class="noise" data-s="0" data-u="1">
+                  <p class="k k--sm">Bei Nahrungsergänzung wird viel behauptet.</p>
+                  <p class="noise__w"><s>„Wunderformel“</s> <s>„Sofort-Effekt“</s> <s>„Durchbruch“</s></p>
+                </div>
+                <div class="reg" data-s="1">
+                  <div class="doc"><span class="doc__eu">EU</span><b>Verordnung (EU) Nr.&nbsp;432/2012</b><span>Liste zulässiger gesundheitsbezogener Angaben</span></div>
+                  <ul class="checks" data-s="2"><li><svg class="ic"><use href="#i-check"/></svg><span>Wissenschaftlich geprüft</span></li><li><svg class="ic"><use href="#i-check"/></svg><span>In der Verordnung gelistet</span></li></ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="sc" id="sc-claims">
+              <p class="lbl" data-s="0">Niacin und Vitamin B6 · zugelassene Angaben · Quelle&nbsp;[4]</p>
+              <ul class="rows">
+                <li data-s="1"><svg class="ic"><use href="#i-check"/></svg><span>tragen zu einem <strong>normalen Energiestoffwechsel</strong> bei</span></li>
+                <li data-s="2"><svg class="ic"><use href="#i-check"/></svg><span>tragen zur <strong>Verringerung von Müdigkeit und Ermüdung</strong> bei</span></li>
+                <li data-s="3"><svg class="ic"><use href="#i-check"/></svg><span>tragen zur <strong>normalen psychischen Funktion</strong> bei</span></li>
+                <li data-s="4"><svg class="ic"><use href="#i-check"/></svg><span>tragen zu einer <strong>normalen Funktion des Nervensystems</strong> bei</span></li>
+              </ul>
+            </div>
+
+            <div class="sc" id="sc-wording">
+              <p class="k" data-s="0"><span class="dim">Keine Werbeversprechen.</span> Der <em>Wortlaut</em> der Verordnung.</p>
+            </div>
+
+            <!-- 5 · Das Protokoll -->
+            <div class="sc" id="sc-pillars">
+              <div class="swap">
+                <p class="k k--sm" data-s="0" data-u="1">Ein Supplement allein löst das Problem nicht.</p>
+                <p class="k k--sm" data-s="1">Nachhaltige Leistung steht auf <em>drei Säulen</em>.</p>
+              </div>
+              <ol class="pil" data-s="1">
+                <li data-on="2"><span class="pil__n">01</span><b>Schlaf und Stress&shy;management</b><p data-s="3">60&nbsp;Min. Abschaltroutine · feste Zeiten · Erholungsblöcke im Kalender</p></li>
+                <li data-on="4"><span class="pil__n">02</span><b>Bewegung und Energie</b><p data-s="5">20–30&nbsp;Min. intensiv, 3–4× pro Woche · Tageslicht · Trinken</p></li>
+                <li data-on="6"><span class="pil__n">03</span><b>Gezielte Supple&shy;mentierung</b><p data-s="6">Erst wenn die ersten beiden stehen</p></li>
+              </ol>
+            </div>
+
+            <div class="sc" id="sc-third">
+              <p class="k" data-s="0">Ein Supplement ersetzt keinen Schlaf.</p>
+              <p class="k k--sm" data-s="1">Deshalb ist es Säule <em>drei</em>&nbsp;– <span class="dim">nicht Säule eins.</span></p>
+            </div>
+
+            <!-- 6 · Die Formel -->
+            <div class="sc sc--split" id="sc-product">
+              <div class="prod" data-s="0"><span class="prod__glow"></span><x-img name="duoside" sizes="(min-width: 700px) 320px, 44vw" alt=""></div>
+              <div class="sc__txt">
+                <p class="lbl" data-s="0">Säule 3 · Nahrungsergänzungsmittel</p>
+                <p class="k" data-s="0">EnduNAD+</p>
+                <ul class="stats" data-s="1"><li><b>2</b><span>Kapseln täglich</span></li><li><b>9</b><span>Inhaltsstoffe</span></li><li><b>0</b><span>verdeckte Mischungen</span></li></ul>
+              </div>
+            </div>
+
+            <div class="sc" id="sc-label">
+              <p class="lbl" data-s="0">Pro Tagesdosis · 2 Kapseln · laut Etikett</p>
+              <dl class="lab">
+                <div data-s="0"><dt>Niacin <small>Vitamin B3</small></dt><dd>250&nbsp;mg <small>1562&nbsp;% NRV</small></dd></div>
+                <div data-s="1"><dt>L‑Tryptophan</dt><dd>200&nbsp;mg</dd></div>
+                <div data-s="2"><dt>Vitamin B6</dt><dd>2,8&nbsp;mg <small>200&nbsp;% NRV</small></dd></div>
+              </dl>
+              <ul class="lab2" data-s="3">
+                <li><span>Grüntee-Extrakt</span><b>60&nbsp;mg EGCG</b></li>
+                <li><span>Bockshornklee-Extrakt</span><b>300&nbsp;mg</b></li>
+                <li><span>Kamillenblüten-Extrakt</span><b>150&nbsp;mg</b></li>
+                <li><span>Weintrauben-Extrakt</span><b>50&nbsp;mg</b></li>
+                <li><span>Alpha-Liponsäure</span><b>50&nbsp;mg</b></li>
+                <li><span>Piperin-Extrakt</span><b>2&nbsp;mg</b></li>
+              </ul>
+              <p class="lbl lbl--note" data-s="4">Forschung zum NAD+‑Stoffwechsel: Quellen&nbsp;[5]–[9] unter dem Video</p>
+            </div>
+
+            <div class="sc" id="sc-open">
+              <p class="k" data-s="0">Keine verdeckten Mischungen. <em>Zeile für Zeile.</em></p>
+            </div>
+
+            <!-- 7 · Was wir nicht versprechen -->
+            <div class="sc" id="sc-not">
+              <p class="k k--sm" data-s="0">Was Sie in den meisten Videos <em>nicht</em> hören:</p>
+              <ul class="rows rows--x">
+                <li data-s="1"><i class="x"></i><span>EnduNAD+ ist <strong>kein Medikament</strong>.</span></li>
+                <li data-s="2"><i class="x"></i><span>Es ersetzt <strong>keine ärztliche Behandlung</strong> und keine gesunde Lebensweise.</span></li>
+                <li data-s="3"><i class="x"></i><span>Es ist <strong>keine Sofortlösung</strong>.</span></li>
+              </ul>
+            </div>
+
+            <div class="sc" id="sc-honest">
+              <ul class="rows rows--n">
+                <li data-s="0"><b>1</b><span>Wie schnell jemand einen Unterschied bemerkt, ist <strong>individuell</strong>.</span></li>
+                <li data-s="1"><b>2</b><span>Ohne die ersten beiden Säulen bleibt jedes Supplement <strong>unter seinen Möglichkeiten</strong>.</span></li>
+                <li data-s="2"><b>3</b><span>In Behandlung oder Medikamente? <strong>Vorher mit dem Arzt sprechen.</strong></span></li>
+              </ul>
+            </div>
+
+            <!-- 8 · So starten Sie -->
+            <div class="sc" id="sc-days">
+              <div class="swap">
+                <p class="k k--sm" data-s="0" data-u="2">Wenn Sie es testen wollen, <em>dann richtig</em>.</p>
+                <p class="k k--sm" data-s="2">Ein belastbares Urteil braucht ein <em>längeres Zeitfenster</em>.</p>
+              </div>
+              <ul class="bars">
+                <li data-s="1" style="--w:16.67%"><span>1 Flasche</span><i><b></b></i><span>30 Tage</span></li>
+                <li data-s="3" style="--w:50%"><span>3 Flaschen</span><i><b></b></i><span>90 Tage</span></li>
+                <li data-s="3" style="--w:100%;--d:1"><span>6 Flaschen</span><i><b></b></i><span>180 Tage</span></li>
+              </ul>
+            </div>
+
+            <div class="sc" id="sc-track">
+              <div class="log" data-s="0">
+                <p class="lbl">Wochenprotokoll · Skala 1–10</p>
+                <div class="log__grid" aria-hidden="true">
+                  <span></span><span>W1</span><span>W2</span><span>W3</span><span>W4</span><span>W5</span><span>W6</span>
+                  <b>Energie am Nachmittag</b><i></i><i></i><i></i><i></i><i></i><i></i>
+                  <b>Konzentration</b><i></i><i></i><i></i><i></i><i></i><i></i>
+                  <b>Schlafqualität</b><i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+              </div>
+              <p class="k k--sm" data-s="1">Entscheiden Sie nach <em>Zahlen</em>&nbsp;– nicht nach Gefühl.</p>
+              <p class="lbl lbl--note" data-s="2">Preis und Garantiebedingungen: auf der offiziellen Bestellseite</p>
+            </div>
+
+            <!-- 9 · Der erste Schritt -->
+            <div class="sc" id="sc-close">
+              <p class="k k--sm dim" data-s="0">Wer zwanzig Jahre auf hohem Niveau arbeiten will, braucht dafür selten mehr Willenskraft.</p>
+              <p class="k k--xl" data-s="1">Er braucht ein <em>Protokoll</em>.</p>
+            </div>
+
+            <div class="sc" id="sc-step">
+              <p class="k trio" data-s="0"><span style="--d:0">Schlaf.</span> <span style="--d:1">Bewegung.</span> <span style="--d:2"><em>Und eine Formel, bei der Sie wissen, was drin ist.</em></span></p>
+              <p class="down" data-s="1"><span>Der erste Schritt: direkt unter diesem Video</span><svg class="ic"><use href="#i-arrow"/></svg></p>
+            </div>
+
+          </div>
+
+          <button type="button" class="poster" data-start>
+            <span class="poster__btn"><svg class="ic"><use href="#i-play"/></svg></span>
+            <span class="poster__t">Briefing starten</span>
+            <span class="poster__d" data-note data-silent="{{VSL_MMSS}} Min. · mit Untertiteln">{{VSL_MMSS}} Min. · mit Ton und Untertiteln</span>
+          </button>
+
+          <div class="end" data-end>
+            <p class="end__t">Der erste Schritt</p>
+            <a class="btn btn--cta btn--lg" href="{{OFFER}}" target="_blank" rel="noopener nofollow sponsored" data-cta="bf-end"><span>Zur offiziellen Bestellseite</span><svg class="ic btn__arrow"><use href="#i-arrow"/></svg></a>
+            <button type="button" class="end__re" data-replay><svg class="ic"><use href="#i-replay"/></svg><span>Erneut ansehen</span></button>
+          </div>
+        </div>
+
+        <div class="caps" data-caps aria-live="off">
+{{VSL_CAPTIONS}}
+        </div>
+
+        <div class="ctl">
+          <input class="ctl__seek" type="range" min="0" max="{{VSL_DURATION}}" step="0.1" value="0" aria-label="Position im Briefing" data-seek>
+          <div class="ctl__row">
+            <button type="button" class="ctl__b" data-toggle aria-label="Wiedergabe / Pause"><svg class="ic ic--play"><use href="#i-play"/></svg><svg class="ic ic--pause"><use href="#i-pause"/></svg></button>
+            <span class="ctl__time"><span data-cur>0:00</span> / {{VSL_MMSS}}</span>
+            <button type="button" class="ctl__b ctl__b--txt" data-rate aria-label="Wiedergabegeschwindigkeit">1×</button>
+            <button type="button" class="ctl__b" data-cc aria-pressed="true" aria-label="Untertitel"><svg class="ic"><use href="#i-cc"/></svg></button>
+            <button type="button" class="ctl__b" data-mute aria-pressed="false" aria-label="Ton aus"><svg class="ic ic--sound"><use href="#i-sound"/></svg><svg class="ic ic--mute"><use href="#i-mute"/></svg></button>
+          </div>
+        </div>
+        <noscript><p class="player__nojs">Für die Präsentation wird JavaScript benötigt. Den vollständigen Text finden Sie weiter unten im Transkript.</p></noscript>
+      </div>
+
+      <nav class="bf-chapters" aria-label="Kapitel">
+        <p class="mono">Kapitel</p>
+        <ol class="chapters">
+{{VSL_CHAPTERS}}
+        </ol>
+      </nav>
+    </div>
+
+    <div class="bf-cta" data-hot>
+      <a class="btn btn--cta btn--lg" href="{{OFFER}}" target="_blank" rel="noopener nofollow sponsored" data-cta="bf-under-video" data-cta-primary><span>Zur offiziellen Bestellseite</span><svg class="ic btn__arrow"><use href="#i-arrow"/></svg></a>
+      <p>Preis, Verfügbarkeit und Garantiebedingungen sehen Sie dort. <a href="{{HOME}}#formel" data-cta="bf-to-formula">Erst die Formel im Detail ansehen</a></p>
+      <ul class="assure assure--center">
+        <li><svg class="ic"><use href="#i-shield"/></svg>Originalprodukt mit Garantie</li>
+        <li><svg class="ic"><use href="#i-lock"/></svg>Sichere Zahlung</li>
+        <li><svg class="ic"><use href="#i-truck"/></svg>Verfolgbarer Versand</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- What may officially be said: the four authorised claims, in full wording. -->
+<section class="sec sec--paper">
+  <div class="wrap">
+    <div class="proven bf-proven">
+      <div class="proven__head rv">
+        <span class="stamp"><svg class="ic"><use href="#i-shield"/></svg>EU‑zugelassene Angaben</span>
+        <h2 class="h3">Was für Niacin und Vitamin&nbsp;B6 offiziell gilt</h2>
+        <p>Diese vier Aussagen sind in der EU geprüft und zugelassen.<a class="fn" href="#fn-claims" aria-label="Fußnote">*</a> Alles andere im Briefing beschreibt Biologie oder das Etikett.</p>
+      </div>
+      <ul class="proven__grid">
+        <li class="rv" style="--i:0"><svg class="ic"><use href="#i-bolt"/></svg><span class="mono">Energie</span><p>Niacin und Vitamin B6 tragen zu einem <strong>normalen Energiestoffwechsel</strong> bei.</p></li>
+        <li class="rv" style="--i:1"><svg class="ic"><use href="#i-cycle"/></svg><span class="mono">Müdigkeit</span><p>Niacin und Vitamin B6 tragen zur <strong>Verringerung von Müdigkeit und Ermüdung</strong> bei.</p></li>
+        <li class="rv" style="--i:2"><svg class="ic"><use href="#i-focus"/></svg><span class="mono">Psyche</span><p>Niacin und Vitamin B6 tragen zur <strong>normalen psychischen Funktion</strong> bei.</p></li>
+        <li class="rv" style="--i:3"><svg class="ic"><use href="#i-pulse"/></svg><span class="mono">Nervensystem</span><p>Niacin und Vitamin B6 tragen zu einer <strong>normalen Funktion des Nervensystems</strong> bei.</p></li>
+      </ul>
+      <p class="proven__fn" id="fn-claims">* Zugelassene gesundheitsbezogene Angaben gemäß Verordnung (EU) Nr.&nbsp;432/2012. EnduNAD+ liefert pro Tagesdosis (2&nbsp;Kapseln) 250&nbsp;mg Niacin (1562&nbsp;% NRV) und 2,8&nbsp;mg Vitamin&nbsp;B6 (200&nbsp;% NRV).</p>
+    </div>
+  </div>
+</section>
+
+<!-- Formula + offer -->
+<section class="sec sec--ink offer" id="formel">
+  <div class="offer__bg" aria-hidden="true"></div>
+  <div class="wrap bf-offer">
+    <div>
+      <p class="eyebrow rv">Die Formel</p>
+      <h2 class="h2 rv" style="--i:1">Neun Inhaltsstoffe&nbsp;– <em>jede Menge offen</em></h2>
+      <table class="facts-table bf-table rv" style="--i:2">
+        <caption class="sr">Inhaltsstoffe pro Tagesdosis (2 Kapseln) laut Etikett</caption>
+        <thead class="sr"><tr><th scope="col">Inhaltsstoff</th><th scope="col">Menge</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Niacin <small>Vitamin B3</small></th><td class="amt">250&nbsp;mg<small>1562&nbsp;% NRV</small></td></tr>
+          <tr><th scope="row">L‑Tryptophan</th><td class="amt">200&nbsp;mg</td></tr>
+          <tr><th scope="row">Vitamin B6</th><td class="amt">2,8&nbsp;mg<small>200&nbsp;% NRV</small></td></tr>
+          <tr><th scope="row">Bockshornklee-Extrakt <small>2&nbsp;% Trigonellin</small></th><td class="amt">300&nbsp;mg</td></tr>
+          <tr><th scope="row">Kamillenblüten-Extrakt <small>5&nbsp;% Apigenin</small></th><td class="amt">150&nbsp;mg</td></tr>
+          <tr><th scope="row">Grüntee-Extrakt <small>40&nbsp;% EGCG</small></th><td class="amt">150&nbsp;mg<small>= 60&nbsp;mg EGCG</small></td></tr>
+          <tr><th scope="row">Weintrauben-Extrakt <small>2&nbsp;% Resveratrol</small></th><td class="amt">50&nbsp;mg</td></tr>
+          <tr><th scope="row">Alpha-Liponsäure <small>ALA</small></th><td class="amt">50&nbsp;mg</td></tr>
+          <tr><th scope="row">Schwarzer-Pfeffer-Extrakt <small>BioPerine®, 95&nbsp;% Piperin</small></th><td class="amt">2&nbsp;mg</td></tr>
+        </tbody>
+      </table>
+      <p class="formula__fn">Angaben pro Tagesdosis (2&nbsp;Kapseln) laut Etikett. Gesundheitsbezogene Aussagen beziehen sich ausschließlich auf Niacin und Vitamin&nbsp;B6.</p>
+    </div>
+
+    <div class="bf-buy">
+      <div class="bf-buy__img rv" data-live><div class="tilt" data-tilt><div class="tilt__in"><span class="tilt__glow"></span><x-img name="duoside" sizes="(min-width: 980px) 380px, 70vw" alt="EnduNAD+ Flasche und Verpackung"></div></div></div>
+      <div class="packs">
+        <article class="pack rv">
+          <p class="pack__label mono">Erster Test</p>
+          <h3 class="pack__title">3 Flaschen</h3>
+          <p class="pack__desc">90 Tagesportionen&nbsp;– das Zeitfenster für ein erstes belastbares Urteil.</p>
+          <a class="btn btn--line" href="{{OFFER}}" target="_blank" rel="noopener nofollow sponsored" data-cta="bf-pack-3"><span>Mit 3 Flaschen starten</span><svg class="ic btn__arrow"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="pack pack--hl rv" style="--i:1">
+          <span class="pack__badge">Empfohlen</span>
+          <p class="pack__label mono">Komplettes Protokoll</p>
+          <h3 class="pack__title">6 Flaschen</h3>
+          <p class="pack__desc">180 Tagesportionen&nbsp;– ein kompletter Zyklus für eine fundierte Bewertung.</p>
+          <a class="btn btn--cta" href="{{OFFER}}" target="_blank" rel="noopener nofollow sponsored" data-cta="bf-pack-6" data-cta-primary><span>Komplettes Protokoll starten</span><svg class="ic btn__arrow"><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+      <p class="buy__fn">Preis und Verfügbarkeit sehen Sie auf der offiziellen Bestellseite.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Transcript + sources: everything said in the briefing, readable and checkable. -->
+<section class="sec sec--paper">
+  <div class="wrap bf-read">
+    <details class="bf-transcript">
+      <summary><span>Transkript des Briefings lesen</span><svg class="ic"><use href="#i-chev"/></svg></summary>
+      <div class="bf-transcript__body">
+{{VSL_TRANSCRIPT}}
+      </div>
+    </details>
+
+    <div class="sources">
+      <div class="sources__head">
+        <span class="stamp"><svg class="ic"><use href="#i-check"/></svg>Quellen zum Briefing</span>
+        <p>Die im Briefing genannten Zahlen und Zusammenhänge stammen aus den folgenden Veröffentlichungen und aus der Verordnung (EU) Nr.&nbsp;432/2012.</p>
+      </div>
+      <details class="sources__list">
+        <summary><span>Quellen ansehen</span><svg class="ic"><use href="#i-chev"/></svg></summary>
+        {{> refs}}
+        <p>Die Quellen beziehen sich auf einzelne Inhaltsstoffe und Grundlagenforschung, nicht auf Studien mit EnduNAD+ als Produkt.</p>
+      </details>
+    </div>
+  </div>
+</section>
+</main>
+
+{{> footer}}
+
+<div class="dock" data-dock aria-hidden="true">
+  <div class="dock__prod"><x-img name="bottle" sizes="28px" alt=""><span><strong>EnduNAD+</strong>60 Kapseln · 30 Portionen</span></div>
+  <a class="btn btn--cta btn--sm" href="{{OFFER}}" target="_blank" rel="noopener nofollow sponsored" data-cta="bf-dock" tabindex="-1"><span>Zur Bestellseite</span><svg class="ic btn__arrow"><use href="#i-arrow"/></svg></a>
+</div>
+
+{{BODY_END}}
+</body>
+</html>

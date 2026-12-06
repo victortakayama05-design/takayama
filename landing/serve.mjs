@@ -1,5 +1,5 @@
 // Minimal static server for the built theme folder: node serve.mjs [port]
-// Open http://127.0.0.1:8765/preview.html
+// Open http://127.0.0.1:8765/preview.html (or preview-advertorial.html, preview-briefing.html)
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -18,6 +18,7 @@ const TYPES = {
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
   '.woff2': 'font/woff2',
+  '.mp3': 'audio/mpeg',
 };
 
 createServer(async (req, res) => {
@@ -33,7 +34,16 @@ createServer(async (req, res) => {
       body = gzipSync(body);
       headers['content-encoding'] = 'gzip';
     }
-    res.writeHead(200, headers);
+    // Byte ranges, so audio can be seeked like on the production server.
+    const range = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || '');
+    if (range && !headers['content-encoding']) {
+      const size = body.length;
+      const start = range[1] ? Number(range[1]) : Math.max(0, size - Number(range[2]));
+      const end = range[1] && range[2] ? Math.min(size - 1, Number(range[2])) : size - 1;
+      res.writeHead(206, { ...headers, 'accept-ranges': 'bytes', 'content-range': `bytes ${start}-${end}/${size}` });
+      return res.end(body.subarray(start, end + 1));
+    }
+    res.writeHead(200, { ...headers, 'accept-ranges': 'bytes' });
     res.end(body);
   } catch {
     res.writeHead(404).end('not found');

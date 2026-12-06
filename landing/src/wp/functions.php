@@ -2,9 +2,10 @@
 /**
  * EnduNAD+ Performance – theme bootstrap.
  *
- * The landing page is one template (index.php) with its CSS inlined, so this
- * file only does two things: set the document title, and stop WordPress and
- * plugins from adding assets the page does not use.
+ * Every page is one template with its CSS inlined, so this file only does three
+ * things: serve the extra pages (advertorial, briefing) on their own paths, set
+ * the document title, and stop WordPress and plugins from adding assets the
+ * pages do not use.
  *
  * @package EnduNAD_Performance
  */
@@ -23,10 +24,98 @@ add_action(
 	}
 );
 
+/**
+ * Pages served by the theme itself, without a WordPress page behind them.
+ * Path (no slashes at the ends) => array( template file, document title ).
+ * Generated from the page list in landing/build.mjs.
+ *
+ * @return array
+ */
+function endunad_performance_routes() {
+	return array(
+{{ROUTES}}
+	);
+}
+
+/**
+ * The route for the current request, or null when the landing page should answer.
+ *
+ * @return array|null
+ */
+function endunad_performance_current_route() {
+	static $endunad_route = false;
+	if ( false !== $endunad_route ) {
+		return $endunad_route;
+	}
+	$endunad_route = null;
+	if ( is_admin() || empty( $_SERVER['REQUEST_URI'] ) ) {
+		return $endunad_route;
+	}
+	$endunad_path = trim( (string) wp_parse_url( wp_unslash( $_SERVER['REQUEST_URI'] ), PHP_URL_PATH ), '/' );
+	$endunad_base = trim( (string) wp_parse_url( home_url(), PHP_URL_PATH ), '/' );
+	if ( '' !== $endunad_base && 0 === strpos( $endunad_path . '/', $endunad_base . '/' ) ) {
+		$endunad_path = trim( substr( $endunad_path, strlen( $endunad_base ) ), '/' );
+	}
+	$endunad_routes = endunad_performance_routes();
+	if ( isset( $endunad_routes[ $endunad_path ] ) && is_readable( get_template_directory() . '/' . $endunad_routes[ $endunad_path ][0] ) ) {
+		$endunad_route = $endunad_routes[ $endunad_path ];
+	}
+	return $endunad_route;
+}
+
+/**
+ * A route is not a post: clear the query WordPress derived from the URL, so the
+ * request is neither looked up in the database nor answered as "404 Not Found".
+ */
+add_filter(
+	'request',
+	function ( $endunad_vars ) {
+		return endunad_performance_current_route() ? array() : $endunad_vars;
+	}
+);
+
+add_filter(
+	'template_include',
+	function ( $endunad_template ) {
+		$endunad_route = endunad_performance_current_route();
+		return $endunad_route ? get_template_directory() . '/' . $endunad_route[0] : $endunad_template;
+	},
+	99
+);
+
+/**
+ * Keep the route's own URL: no redirect to a "canonical" address of the cleared query.
+ */
+add_action(
+	'template_redirect',
+	function () {
+		if ( endunad_performance_current_route() ) {
+			remove_action( 'template_redirect', 'redirect_canonical' );
+		}
+	},
+	0
+);
+
+/**
+ * Advertorial and briefing are landing pages for paid traffic, not search results.
+ */
+add_filter(
+	'wp_robots',
+	function ( $endunad_robots ) {
+		if ( endunad_performance_current_route() ) {
+			$endunad_robots['noindex'] = true;
+			$endunad_robots['follow']  = true;
+			unset( $endunad_robots['max-image-preview'] );
+		}
+		return $endunad_robots;
+	}
+);
+
 add_filter(
 	'pre_get_document_title',
 	function () {
-		return '{{TITLE}}';
+		$endunad_route = endunad_performance_current_route();
+		return $endunad_route ? $endunad_route[1] : '{{TITLE}}';
 	}
 );
 

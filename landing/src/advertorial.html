@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html {{HTML_ATTRS}}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{{HEAD_START}}
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="theme-color" content="#F3F6FA">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Warum viele lange Arbeitstage um 17 Uhr kippen">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:image" content="{{ASSETS}}/img/og.jpg">
+<link rel="icon" href="{{ASSETS}}/img/favicon.svg" type="image/svg+xml">
+{{PRELOAD}}
+<style>{{CSS}}</style>
+<script defer src="{{ASSETS}}/js/app.js?v={{VERSION}}"></script>
+{{HEAD_END}}
+</head>
+<body {{BODY_CLASS}}>
+{{BODY_OPEN}}
+<a class="skip" href="#main">Zum Inhalt springen</a>
+{{> sprite}}
+<div class="progress" aria-hidden="true"></div>
+
+<!-- The label must be the first thing a reader sees: this is paid content. -->
+<p class="adv-flag"><span>Anzeige</span> Dieser Beitrag ist Werbung und enthält Links zu einem Produkt.</p>
+
+<header class="adv-mast">
+  <div class="adv-wrap adv-mast__in">
+    <a class="adv-mast__name" href="{{HOME}}">Elite Vitality Hub <i>Magazin</i></a>
+    <span class="adv-mast__rubric">Leistung &amp; Energie</span>
+  </div>
+</header>
+
+<main id="main">
+<article class="adv" data-read>
+  <header class="adv-wrap adv-head">
+    <p class="adv-kicker">Energie im Führungsalltag</p>
+    <h1 class="adv-h1">Warum viele lange Arbeitstage um 17&nbsp;Uhr kippen&nbsp;– und was der Energiestoffwechsel damit zu tun hat</h1>
+    <p class="adv-standfirst">Der vierte Kaffee hilft nicht mehr, die wichtigste Entscheidung steht noch aus. Was hinter dem Nachmittagstief steckt, was die EU über Niacin und Vitamin&nbsp;B6 sagen lässt&nbsp;– und warum ein Supplement immer nur die dritte Säule sein kann.</p>
+    <p class="adv-meta">Von der Redaktion · Lesezeit 5 Minuten · Mit Quellenangaben</p>
+  </header>
+
+  <div class="adv-wrap adv-body">
+    <p class="adv-lead">Es ist 17&nbsp;Uhr. Seit dem Morgen reiht sich Termin an Termin: Jour fixe, Budgetrunde, zwei Bewerbergespräche. Die Entscheidung, die heute wirklich zählt, liegt noch auf dem Tisch. Und genau jetzt lässt die Konzentration nach.</p>
+    <p>Wer ein Unternehmen führt oder aufbaut, kennt dieses Muster. Die naheliegende Reaktion ist ein weiterer Kaffee. Die ehrlichere Frage lautet: Warum reicht die Energie nicht bis zum Abend?</p>
+
+    <h2>Koffein überdeckt Müdigkeit&nbsp;– Energie liefert es nicht</h2>
+    <p>Koffein besetzt im Gehirn die Andockstellen für Adenosin, einen Botenstoff, der Müdigkeit signalisiert. Das Signal wird leiser, die Ursache bleibt. Viele kennen die Folge: Die dritte oder vierte Tasse wirkt schwächer als die erste, und der Einbruch kommt später&nbsp;– aber er kommt.</p>
+
+    <figure class="daycard adv-fig rv" data-draw>
+      <figcaption class="daycard__top">
+        <span class="mono">Energie · ein typischer Hochdruck-Tag</span>
+        <span class="daycard__legend"><i class="lg lg--a"></i>Heute<i class="lg lg--b"></i>Ziel</span>
+      </figcaption>
+      <div class="daychart">
+        <svg viewBox="0 0 560 280" role="img" aria-label="Schematischer Energieverlauf: Koffeinspitzen am Vormittag, Absturz nach 17 Uhr. Ziel: stabile Energie über den Tag.">
+          <defs>
+            <linearGradient id="g-day" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#FFB224"/><stop offset=".62" stop-color="#FFB224"/><stop offset=".8" stop-color="#FF6B4A"/><stop offset="1" stop-color="#FF4D6A"/></linearGradient>
+            <linearGradient id="g-fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FFB224" stop-opacity=".22"/><stop offset="1" stop-color="#FFB224" stop-opacity="0"/></linearGradient>
+          </defs>
+          <rect class="zone" x="24" y="206" width="512" height="54" rx="6"/>
+          <path class="grid" d="M24 60h512M24 133h512M24 206h512"/>
+          <path class="crash" d="M376 40v220"/>
+          <path class="area" d="M24 214C52 206 60 96 88 92s34 62 60 66 34-84 62-88 40 78 66 82 38-52 62-50 30 22 46 46 46 96 82 102 62 2 70 2V260H24z"/>
+          <path class="goal" d="M24 190C70 120 120 96 200 92s200-2 250 14 70 44 86 62"/>
+          <path class="line" pathLength="1" d="M24 214C52 206 60 96 88 92s34 62 60 66 34-84 62-88 40 78 66 82 38-52 62-50 30 22 46 46 46 96 82 102 62 2 70 2"/>
+          <g class="dots">
+            <g style="--d:0"><circle cx="88" cy="92" r="4.5"/></g>
+            <g style="--d:1"><circle cx="210" cy="70" r="4.5"/></g>
+            <g style="--d:2"><circle cx="338" cy="102" r="4.5"/></g>
+          </g>
+        </svg>
+        <b style="--x:15.7%;--y:29%;--d:0">Kaffee</b>
+        <b style="--x:37.5%;--y:21%;--d:1">Kaffee</b>
+        <b style="--x:60.4%;--y:32.5%;--d:2">Kaffee</b>
+        <b class="is-crash" style="--x:67.1%;--y:14%">17 Uhr</b>
+        <b class="is-zone" style="--x:6.4%;--y:90%">Überlebensmodus</b>
+      </div>
+      <div class="axis" aria-hidden="true"><span>06</span><span>10</span><span>14</span><span>18</span><span>22 Uhr</span></div>
+      <p class="daycard__note">Schematische Darstellung&nbsp;– keine Messdaten.</p>
+    </figure>
+
+    <h2>Wo Energie tatsächlich entsteht</h2>
+    <p>Energie entsteht in den Zellen, genauer in den Mitochondrien. Damit sie Nährstoffe in Energie umwandeln können, brauchen Zellen ein Coenzym: NAD+, ausgeschrieben Nicotinamid-Adenin-Dinukleotid. Es ist an Hunderten von Stoffwechselreaktionen beteiligt.<a class="ref" href="#q2">2</a></p>
+    <p>Bemerkenswert ist, was Forscher in menschlichem Gewebe gemessen haben. In Hautproben von Neugeborenen bis zu 77-Jährigen war der NAD+-Gehalt umso niedriger, je älter die Spender waren.<a class="ref" href="#q1">1</a> Seither gehört NAD+ zu den meistuntersuchten Molekülen der Alternsforschung.</p>
+    <p>Der Körper stellt NAD+ selbst her&nbsp;– unter anderem aus Niacin (Vitamin&nbsp;B3) und der Aminosäure Tryptophan, die wir über die Nahrung aufnehmen.<a class="ref" href="#q3">3</a></p>
+
+    <h2>Was die EU über Niacin und Vitamin&nbsp;B6 sagen lässt</h2>
+    <p>Bei Nahrungsergänzungsmitteln wird viel versprochen. In der EU ist streng geregelt, was davon erlaubt ist: Gesundheitsbezogene Aussagen müssen wissenschaftlich geprüft und in einer Verordnung gelistet sein.<a class="ref" href="#q4">4</a> Für Niacin und Vitamin&nbsp;B6 stehen dort unter anderem diese Sätze:</p>
+
+    <aside class="adv-box rv">
+      <span class="stamp"><svg class="ic"><use href="#i-shield"/></svg>EU-zugelassene Angaben</span>
+      <ul class="adv-claims">
+        <li><svg class="ic"><use href="#i-check"/></svg><span>Niacin und Vitamin B6 tragen zu einem <strong>normalen Energiestoffwechsel</strong> bei.</span></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><span>Niacin und Vitamin B6 tragen zur <strong>Verringerung von Müdigkeit und Ermüdung</strong> bei.</span></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><span>Niacin und Vitamin B6 tragen zur <strong>normalen psychischen Funktion</strong> bei.</span></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><span>Niacin und Vitamin B6 tragen zu einer <strong>normalen Funktion des Nervensystems</strong> bei.</span></li>
+      </ul>
+      <p class="adv-box__fn">Verordnung (EU) Nr.&nbsp;432/2012. Voraussetzung ist eine Mindestmenge des jeweiligen Vitamins pro Tagesdosis.</p>
+    </aside>
+
+    <h2>Warum ein Supplement nur die dritte Säule ist</h2>
+    <p>Kein Präparat gleicht fünf Stunden Schlaf aus. Wer dauerhaft leistungsfähig bleiben will, braucht zuerst zwei andere Dinge.</p>
+    <ol class="adv-pillars">
+      <li><strong>Schlaf und Stressmanagement.</strong> Sechzig Minuten Abschaltroutine vor dem Schlafen, feste Zeiten und Erholungsblöcke im Kalender, die nicht verhandelbar sind.</li>
+      <li><strong>Bewegung und Energie.</strong> Zwanzig bis dreißig Minuten intensives Training, drei- bis viermal pro Woche. Tageslicht am Morgen, ausreichend trinken.</li>
+      <li><strong>Gezielte Supplementierung.</strong> Erst wenn die ersten beiden Säulen stehen, lohnt sich der Blick auf die dritte.</li>
+    </ol>
+
+    <i data-dock-gate></i>
+
+    <h2>Eine Formel, die jede Menge offenlegt</h2>
+    <p>Für diese dritte Säule gibt es EnduNAD+, ein Nahrungsergänzungsmittel mit neun Inhaltsstoffen. Auffällig ist das Etikett: Jede Menge ist einzeln angegeben, verdeckte Mischungen gibt es nicht.</p>
+
+    <aside class="adv-product rv">
+      <div class="adv-product__img"><x-img name="duoside" sizes="(min-width: 700px) 250px, 60vw" alt="EnduNAD+ Flasche und Verpackung"></div>
+      <div class="adv-product__body">
+        <p class="mono">Pro Tagesdosis · 2 Kapseln</p>
+        <dl class="adv-specs">
+          <div><dt>Niacin (Vitamin B3)</dt><dd>250&nbsp;mg <small>1562&nbsp;% NRV</small></dd></div>
+          <div><dt>L‑Tryptophan</dt><dd>200&nbsp;mg</dd></div>
+          <div><dt>Vitamin B6</dt><dd>2,8&nbsp;mg <small>200&nbsp;% NRV</small></dd></div>
+          <div><dt>EGCG aus Grüntee-Extrakt</dt><dd>60&nbsp;mg</dd></div>
+        </dl>
+        <p class="adv-product__more">Dazu Bockshornklee-, Kamillen- und Traubenextrakt, Alpha-Liponsäure und Piperin. 60 Kapseln pro Flasche.</p>
+        <a class="btn btn--cta" href="{{HOME}}" data-cta="adv-product" data-cta-primary><span>Formel und Protokoll ansehen</span><svg class="ic btn__arrow"><use href="#i-arrow"/></svg></a>
+      </div>
+    </aside>
+
+    <h2>Für wen das nichts ist</h2>
+    <p>EnduNAD+ ist kein Medikament und keine Abkürzung. Wer eine Sofortwirkung erwartet, wird enttäuscht. Wer in Behandlung ist, Medikamente nimmt, schwanger ist oder stillt, sollte vorher mit dem Arzt sprechen.</p>
+    <p>Sinnvoll ist ein Test über mehrere Wochen, zusammen mit den ersten beiden Säulen und mit einem einfachen Protokoll: einmal pro Woche Energie am Nachmittag, Konzentration und Schlafqualität notieren. So fällt die Entscheidung nach Zahlen, nicht nach Gefühl.</p>
+
+    <aside class="adv-cta rv">
+      <h2>Das vollständige Protokoll&nbsp;– mit Formel, Quellen und Einnahmehinweisen</h2>
+      <p>Alle drei Säulen im Detail, die komplette Zutatenliste und die Antworten auf die häufigsten Fragen.</p>
+      <div class="adv-cta__row">
+        <a class="btn btn--cta btn--lg" href="{{HOME}}" data-cta="adv-final" data-cta-primary><span>Protokoll und Formel ansehen</span><svg class="ic btn__arrow"><use href="#i-arrow"/></svg></a>
+        <a class="adv-cta__alt" href="{{URL_BRIEFING}}" data-cta="adv-briefing">Lieber als Briefing in 5 Minuten ansehen</a>
+      </div>
+    </aside>
+
+    <section class="adv-sources" aria-labelledby="adv-src">
+      <h2 id="adv-src">Quellen</h2>
+      <div class="sources__list">
+        {{> refs}}
+        <p>Die Quellen beziehen sich auf einzelne Inhaltsstoffe und Grundlagenforschung, nicht auf Studien mit EnduNAD+ als Produkt.</p>
+      </div>
+    </section>
+  </div>
+</article>
+</main>
+
+{{> footer}}
+
+<div class="dock" data-dock data-dock-wait aria-hidden="true">
+  <div class="dock__prod"><x-img name="bottle" sizes="28px" alt=""><span><strong>EnduNAD+</strong>Formel und Protokoll</span></div>
+  <a class="btn btn--cta btn--sm" href="{{HOME}}" data-cta="adv-dock" tabindex="-1"><span>Ansehen</span><svg class="ic btn__arrow"><use href="#i-arrow"/></svg></a>
+</div>
+
+{{BODY_END}}
+</body>
+</html>

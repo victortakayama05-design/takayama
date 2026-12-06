@@ -1,9 +1,9 @@
 {
   "name": "endunad-landing",
   "private": true,
-  "version": "2.0.0",
+  "version": "2.1.0",
   "type": "module",
-  "description": "EnduNAD+ landing page (static, zero-framework) built into a WordPress theme",
+  "description": "EnduNAD+ landing page, advertorial and briefing (static, zero-framework) built into a WordPress theme",
   "scripts": {
     "build": "node build.mjs",
     "serve": "node serve.mjs"
